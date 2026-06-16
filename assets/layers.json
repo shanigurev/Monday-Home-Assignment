@@ -1,0 +1,64 @@
+{
+  "frame": {
+    "width": 1512,
+    "height": 768
+  },
+  "layers": [
+    {
+      "id": "1:639",
+      "name": "image 257",
+      "type": "ROUNDED_RECTANGLE",
+      "x": 1815,
+      "y": 332,
+      "width": 1512,
+      "height": 768,
+      "symbolId": null,
+      "imageHash": "7267758089c7dcff7d75e6f8eeef2e35a4381fc6",
+      "file": "assets/image-257.png"
+    },
+    {
+      "id": "1:640",
+      "name": "image 373",
+      "type": "ROUNDED_RECTANGLE",
+      "x": 2195,
+      "y": 488,
+      "width": 905,
+      "height": 511,
+      "symbolId": null,
+      "imageHash": "37e07b0046cac32e94e1b8ff40d3f47771bb1f82",
+      "file": "assets/image-373.png"
+    },
+    {
+      "id": "1:641",
+      "name": "image 374",
+      "type": "ROUNDED_RECTANGLE",
+      "x": 1815,
+      "y": 445,
+      "width": 219,
+      "height": 655,
+      "symbolId": null,
+      "imageHash": "2a852b60c7fa0f24b88d2ec221c711ffbb795674",
+      "file": "assets/image-374.png"
+    },
+    {
+      "id": "1:642",
+      "name": ".FRAME-SELECTED",
+      "type": "INSTANCE",
+      "x": 2378,
+      "y": 604,
+      "width": 526,
+      "height": 223,
+      "symbolId": "1:2"
+    },
+    {
+      "id": "1:643",
+      "name": ".suggestion",
+      "type": "INSTANCE",
+      "x": 2310,
+      "y": 735,
+      "width": 380,
+      "height": 267,
+      "symbolId": "1:257"
+    }
+  ]
+}

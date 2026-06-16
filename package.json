@@ -1,0 +1,18 @@
+{
+  "name": "trying",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@onmyway133/figma-cli": "^0.1.1",
+    "@resvg/resvg-wasm": "^2.6.2",
+    "openfig-cli": "^0.4.7"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "frame": { "width": 1512, "height": 768 },
+  "layers": [
+    { "name": "image-257", "file": "assets/image-257.png", "x": 0, "y": 0, "width": 1512, "height": 768, "z": 1 },
+    { "name": "image-373", "file": "assets/image-373.png", "x": 380, "y": 156, "width": 905, "height": 511, "z": 2 },
+    { "name": "image-374", "file": "assets/image-374.png", "x": 0, "y": 113, "width": 219, "height": 655, "z": 3 },
+    { "name": "overlay-selection", "file": "assets/overlay-selection.svg", "x": 563, "y": 272, "width": 526, "height": 223, "z": 4 },
+    { "name": "overlay-suggestion", "file": "assets/overlay-suggestion.svg", "x": 495, "y": 403, "width": 380, "height": 267, "z": 5 }
+  ]
+}

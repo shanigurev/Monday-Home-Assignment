@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="20" height="20" viewBox="0 0 20 20">
+<rect x="0" y="0" width="20" height="20" fill="white"/>
+<g transform="matrix(1,0,0,1,1.666666865348816,1.666666865348816)">
+<path d="M16.67,0C16.67,0 10.83,16.67 10.83,16.67C10.83,16.67 7.5,9.17 7.5,9.17C7.5,9.17 0,5.83 0,5.83C0,5.83 16.67,0 16.67,0Z" fill="none" stroke="rgba(30,30,30,1.0000)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

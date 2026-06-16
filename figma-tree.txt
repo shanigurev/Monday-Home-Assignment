@@ -1,0 +1,882 @@
+Nodes: 879  Slides: 0 active / 0 total  Blobs: 389
+Deck name: Untitled
+
+DOCUMENT "Document" (0:0)
+  CANVAS "Page 1" (0:1)
+    FRAME "Frame 6620" (1:638)
+      ROUNDED_RECTANGLE "image 257" (1:639)
+      ROUNDED_RECTANGLE "image 373" (1:640)
+      ROUNDED_RECTANGLE "image 374" (1:641)
+      INSTANCE ".FRAME-SELECTED" (1:642) sym=1:2 overrides=1
+      INSTANCE ".suggestion" (1:643) sym=1:257 overrides=2
+    FRAME "Frame 6632" (1:644)
+      ROUNDED_RECTANGLE "image 257" (1:645)
+      ROUNDED_RECTANGLE "image 373" (1:646)
+      ROUNDED_RECTANGLE "image 374" (1:647)
+      INSTANCE ".FRAME-SELECTED" (1:648) sym=1:2 overrides=1
+      INSTANCE ".suggestion" (1:649) sym=1:235 overrides=6
+    FRAME "Frame 6621" (1:650)
+      ROUNDED_RECTANGLE "image 257" (1:651)
+      ROUNDED_RECTANGLE "image 373" (1:652)
+      ROUNDED_RECTANGLE "image 374" (1:653)
+      INSTANCE ".FRAME-SELECTED" (1:654) sym=1:2 overrides=1
+      INSTANCE ".suggestion" (1:655) sym=1:276 overrides=2
+    FRAME "Frame 6622" (1:656)
+      ROUNDED_RECTANGLE "image 257" (1:657)
+      ROUNDED_RECTANGLE "image 373" (1:658)
+      ROUNDED_RECTANGLE "image 374" (1:659)
+      INSTANCE ".FRAME-SELECTED" (1:660) sym=1:2 overrides=1
+      INSTANCE ".suggestion" (1:661) sym=1:346 overrides=1
+    FRAME "Frame 6623" (1:662)
+      ROUNDED_RECTANGLE "image 257" (1:663)
+      ROUNDED_RECTANGLE "image 373" (1:664)
+      ROUNDED_RECTANGLE "image 374" (1:665)
+      INSTANCE ".FRAME-SELECTED" (1:666) sym=1:2 overrides=1
+      INSTANCE ".suggestion" (1:667) sym=1:295 overrides=2
+    FRAME "Frame 6624" (1:668)
+      ROUNDED_RECTANGLE "image 257" (1:669)
+      ROUNDED_RECTANGLE "image 373" (1:670)
+      ROUNDED_RECTANGLE "image 374" (1:671)
+      INSTANCE ".FRAME-SELECTED" (1:672) sym=1:2 overrides=1
+      INSTANCE ".suggestion" (1:673) sym=1:320 overrides=1
+    FRAME "Frame 6625" (1:674)
+      FRAME "Frame 6516" (1:675)
+        FRAME "Wix Top Header" (1:676)
+          FRAME "Frame" (1:677)
+            FRAME "Frame 6544" (1:678)
+              FRAME "Frame" (1:679)
+                FRAME "Icon Button" (1:680)
+                  INSTANCE "Arrow left" (1:681) sym=1:370 overrides=2
+              FRAME "Frame 8" (1:682)
+                TEXT "March 12 ,4:38PM" (1:683)
+        INSTANCE "nav" (1:684) sym=1:460
+        FRAME "Frame 6532" (1:685)
+          ROUNDED_RECTANGLE "image 369" (1:686)
+          FRAME "Frame 6539" (1:687)
+            FRAME "Frame 6531" (1:688)
+              ROUNDED_RECTANGLE "image 370" (1:689)
+            FRAME "Frame 6530" (1:690)
+              FRAME "Frame 6529" (1:691)
+              FRAME "Frame 6528" (1:692)
+        INSTANCE ".split-btn-suggestion" (1:693) sym=1:381 overrides=2
+      FRAME "Frame 6537" (1:694)
+        FRAME "Frame 6508" (1:695)
+          FRAME "Frame 6506" (1:696)
+            FRAME "Frame 6538" (1:697)
+              TEXT "Version history" (1:698)
+            INSTANCE "Select Field" (1:699) sym=1:508 overrides=3
+          FRAME "Frame 6510" (1:700)
+            FRAME "Frame 6509" (1:701)
+              FRAME "Frame 6519" (1:702)
+                TEXT "June" (1:703)
+              FRAME "Frame 6509" (1:704)
+                INSTANCE ".version-history-item" (1:705) sym=1:573 overrides=3
+                INSTANCE ".version-history-item" (1:706) sym=1:573 overrides=4
+                INSTANCE ".version-history-item" (1:707) sym=1:573 overrides=4
+                INSTANCE ".version-history-item" (1:708) sym=1:573 overrides=4
+            FRAME "Frame 6508" (1:709)
+              FRAME "Frame 6520" (1:710)
+                TEXT "February" (1:711)
+              FRAME "Frame 6509" (1:712)
+                INSTANCE ".version-history-item" (1:713) sym=1:584 overrides=3
+                INSTANCE ".version-history-item" (1:714) sym=1:573 overrides=3
+                INSTANCE ".version-history-item" (1:715) sym=1:573 overrides=3
+                INSTANCE ".version-history-item" (1:716) sym=1:573 overrides=4
+                INSTANCE ".version-history-item" (1:717) sym=1:573 overrides=4
+      INSTANCE ".FRAME-SELECTED" (1:718) sym=1:2 overrides=1
+    FRAME "Frame 6628" (1:719)
+      ROUNDED_RECTANGLE "image 257" (1:720)
+      ROUNDED_RECTANGLE "image 373" (1:721)
+      FRAME "Frame 6556" (1:722)
+        TEXT "Global spread" (1:723)
+      ROUNDED_RECTANGLE "image 374" (1:724)
+      FRAME ".split-btn-suggestion" (1:725)
+        FRAME "Panel Header" (1:726)
+          FRAME "Frame 6551" (1:727)
+            FRAME "Frame 4539" (1:728)
+              FRAME "Frame" (1:729)
+                VECTOR "Vector" (1:730)
+                INSTANCE "Check" (1:731) sym=1:610 overrides=2
+            TEXT "Slide 3 updated" (1:732)
+          VECTOR "Vector 5" (1:733)
+          FRAME "Frame 4540" (1:734)
+            FRAME "Frame" (1:735)
+              INSTANCE "Chevron down" (1:736) sym=1:232 overrides=2
+        LINE "Line 1" (1:737)
+        FRAME "Frame 6638" (1:738)
+          INSTANCE "Button" (1:739) sym=1:153 overrides=2
+          FRAME "Frame 4541" (1:740)
+            FRAME "Frame" (1:741)
+              VECTOR "Vector" (1:742)
+              INSTANCE "X" (1:743) sym=1:421 overrides=2
+    FRAME "Frame 6629" (1:744)
+      FRAME "Frame 6516" (1:745)
+        FRAME "Wix Top Header" (1:746)
+          FRAME "Frame" (1:747)
+            FRAME "Frame 6544" (1:748)
+              FRAME "Frame" (1:749)
+                FRAME "Icon Button" (1:750)
+                  INSTANCE "Arrow left" (1:751) sym=1:370 overrides=2
+              FRAME "Frame 8" (1:752)
+                TEXT "March 12 ,4:38PM" (1:753)
+        INSTANCE "nav" (1:754) sym=1:460
+        FRAME "Frame 6532" (1:755)
+          ROUNDED_RECTANGLE "image 369" (1:756)
+          FRAME "Frame 6539" (1:757)
+            FRAME "Frame 6531" (1:758)
+              ROUNDED_RECTANGLE "image 370" (1:759)
+            FRAME "Frame 6530" (1:760)
+              FRAME "Frame 6529" (1:761)
+              FRAME "Frame 6528" (1:762)
+        INSTANCE ".suggestion-search" (1:763) sym=1:613 overrides=2
+      FRAME "Frame 6537" (1:764)
+        FRAME "Frame 6508" (1:765)
+          FRAME "Frame 6506" (1:766)
+            FRAME "Frame 6538" (1:767)
+              TEXT "Version history" (1:768)
+            INSTANCE "Select Field" (1:769) sym=1:508 overrides=3
+          FRAME "Frame 6510" (1:770)
+            FRAME "Frame 6509" (1:771)
+              FRAME "Frame 6519" (1:772)
+                TEXT "June" (1:773)
+              FRAME "Frame 6509" (1:774)
+                INSTANCE ".version-history-item" (1:775) sym=1:573 overrides=3
+                INSTANCE ".version-history-item" (1:776) sym=1:573 overrides=4
+                INSTANCE ".version-history-item" (1:777) sym=1:573 overrides=4
+                INSTANCE ".version-history-item" (1:778) sym=1:573 overrides=4
+            FRAME "Frame 6508" (1:779)
+              FRAME "Frame 6520" (1:780)
+                TEXT "February" (1:781)
+              FRAME "Frame 6509" (1:782)
+                INSTANCE ".version-history-item" (1:783) sym=1:584 overrides=3
+                INSTANCE ".version-history-item" (1:784) sym=1:573 overrides=3
+                INSTANCE ".version-history-item" (1:785) sym=1:573 overrides=3
+                INSTANCE ".version-history-item" (1:786) sym=1:573 overrides=4
+                INSTANCE ".version-history-item" (1:787) sym=1:573 overrides=4
+      INSTANCE ".FRAME-SELECTED" (1:788) sym=1:2 overrides=1
+    FRAME "Frame 6630" (1:789)
+      FRAME "Frame 6516" (1:790)
+        FRAME "Wix Top Header" (1:791)
+          FRAME "Frame" (1:792)
+            FRAME "Frame 6544" (1:793)
+              FRAME "Frame" (1:794)
+                FRAME "Icon Button" (1:795)
+                  INSTANCE "Arrow left" (1:796) sym=1:370 overrides=2
+              FRAME "Frame 8" (1:797)
+                TEXT "March 12 ,4:38PM" (1:798)
+        INSTANCE "nav" (1:799) sym=1:460
+        FRAME "Frame 6532" (1:800)
+          ROUNDED_RECTANGLE "image 369" (1:801)
+          FRAME "Frame 6539" (1:802)
+            FRAME "Frame 6531" (1:803)
+              ROUNDED_RECTANGLE "image 370" (1:804)
+            FRAME "Frame 6530" (1:805)
+              FRAME "Frame 6529" (1:806)
+              FRAME "Frame 6528" (1:807)
+        INSTANCE ".suggestion" (1:808) sym=1:346 overrides=3
+      FRAME "Frame 6537" (1:809)
+        FRAME "Frame 6508" (1:810)
+          FRAME "Frame 6506" (1:811)
+            FRAME "Frame 6538" (1:812)
+              TEXT "Version history" (1:813)
+            INSTANCE "Select Field" (1:814) sym=1:508 overrides=3
+          FRAME "Frame 6510" (1:815)
+            FRAME "Frame 6509" (1:816)
+              FRAME "Frame 6519" (1:817)
+                TEXT "June" (1:818)
+              FRAME "Frame 6509" (1:819)
+                INSTANCE ".version-history-item" (1:820) sym=1:573 overrides=3
+                INSTANCE ".version-history-item" (1:821) sym=1:573 overrides=4
+                INSTANCE ".version-history-item" (1:822) sym=1:573 overrides=4
+                INSTANCE ".version-history-item" (1:823) sym=1:573 overrides=4
+            FRAME "Frame 6508" (1:824)
+              FRAME "Frame 6520" (1:825)
+                TEXT "February" (1:826)
+              FRAME "Frame 6509" (1:827)
+                INSTANCE ".version-history-item" (1:828) sym=1:584 overrides=3
+                INSTANCE ".version-history-item" (1:829) sym=1:573 overrides=3
+                INSTANCE ".version-history-item" (1:830) sym=1:573 overrides=3
+                INSTANCE ".version-history-item" (1:831) sym=1:573 overrides=4
+                INSTANCE ".version-history-item" (1:832) sym=1:573 overrides=4
+      INSTANCE ".FRAME-SELECTED" (1:833) sym=1:2 overrides=1
+    FRAME "Frame 6631" (1:834)
+      FRAME "Frame 6516" (1:835)
+        FRAME "Wix Top Header" (1:836)
+          FRAME "Frame" (1:837)
+            FRAME "Frame 6544" (1:838)
+              FRAME "Frame" (1:839)
+                FRAME "Icon Button" (1:840)
+                  INSTANCE "Arrow left" (1:841) sym=1:370 overrides=2
+              FRAME "Frame 8" (1:842)
+                TEXT "March 12 ,4:38PM" (1:843)
+        INSTANCE "nav" (1:844) sym=1:460
+        FRAME "Frame 6532" (1:845)
+          ROUNDED_RECTANGLE "image 369" (1:846)
+          FRAME "Frame 6539" (1:847)
+            FRAME "Frame 6531" (1:848)
+              ROUNDED_RECTANGLE "image 370" (1:849)
+            FRAME "Frame 6530" (1:850)
+              FRAME "Frame 6529" (1:851)
+              FRAME "Frame 6528" (1:852)
+        INSTANCE ".suggestion" (1:853) sym=1:235 overrides=5
+      FRAME "Frame 6537" (1:854)
+        FRAME "Frame 6508" (1:855)
+          FRAME "Frame 6506" (1:856)
+            FRAME "Frame 6538" (1:857)
+              TEXT "Version history" (1:858)
+            INSTANCE "Select Field" (1:859) sym=1:508 overrides=3
+          FRAME "Frame 6510" (1:860)
+            FRAME "Frame 6509" (1:861)
+              FRAME "Frame 6519" (1:862)
+                TEXT "June" (1:863)
+              FRAME "Frame 6509" (1:864)
+                INSTANCE ".version-history-item" (1:865) sym=1:573 overrides=3
+                INSTANCE ".version-history-item" (1:866) sym=1:573 overrides=4
+                INSTANCE ".version-history-item" (1:867) sym=1:573 overrides=4
+                INSTANCE ".version-history-item" (1:868) sym=1:573 overrides=4
+            FRAME "Frame 6508" (1:869)
+              FRAME "Frame 6520" (1:870)
+                TEXT "February" (1:871)
+              FRAME "Frame 6509" (1:872)
+                INSTANCE ".version-history-item" (1:873) sym=1:584 overrides=3
+                INSTANCE ".version-history-item" (1:874) sym=1:573 overrides=3
+                INSTANCE ".version-history-item" (1:875) sym=1:573 overrides=3
+                INSTANCE ".version-history-item" (1:876) sym=1:573 overrides=4
+                INSTANCE ".version-history-item" (1:877) sym=1:573 overrides=4
+      INSTANCE ".FRAME-SELECTED" (1:878) sym=1:2 overrides=1
+  CANVAS "Internal Only Canvas" (0:2)
+    SYMBOL ".FRAME-SELECTED" (1:2)
+      FRAME "Frame 16" (1:3)
+      ELLIPSE "Ellipse 1" (1:4)
+      ELLIPSE "Ellipse 2" (1:5)
+      ROUNDED_RECTANGLE "Rectangle 2" (1:6)
+      VECTOR "Rectangle 4" (1:7)
+      VECTOR "Rectangle 5" (1:8)
+      ROUNDED_RECTANGLE "Rectangle 3" (1:9)
+      ELLIPSE "Ellipse 3" (1:10)
+      ELLIPSE "Ellipse 4" (1:11)
+    ROUNDED_RECTANGLE "trying" (1:12)
+    SYMBOL "ai-vector" (1:13)
+      VECTOR "Vector" (1:14)
+    FRAME ".icon-indicator" (1:15)
+      SYMBOL "Property 1=idle" (1:16)
+        INSTANCE "ai-vector" (1:17) sym=1:13
+      SYMBOL "Property 1=loading" (1:18)
+        VECTOR "Vector" (1:19)
+        VECTOR "Vector" (1:20)
+        ELLIPSE "Ellipse 5" (1:21)
+    VARIABLE_SET "Wireframe Tokens" (1:22)
+    VARIABLE "Colors/text-secondary" (1:23)
+    ROUNDED_RECTANGLE "secondary" (1:24)
+    VARIABLE_SET "Color Primitives" (1:25)
+    VARIABLE "Brand/800" (1:26)
+    VARIABLE "Brand/100" (1:27)
+    VARIABLE "Brand B/800" (1:28)
+    VARIABLE_SET "Color" (1:29)
+    VARIABLE "Background/Brand/Default" (1:30)
+    VARIABLE "Gray/900" (1:31)
+    VARIABLE "White/1000" (1:32)
+    VARIABLE "Icon/Default/Default" (1:33)
+    FRAME "More vertical" (1:34)
+      SYMBOL "Size=48" (1:35)
+        VECTOR "Icon" (1:36)
+      SYMBOL "Size=16" (1:37)
+        VECTOR "Icon" (1:38)
+      SYMBOL "Size=20" (1:39)
+        VECTOR "Icon" (1:40)
+      SYMBOL "Size=24" (1:41)
+        VECTOR "Icon" (1:42)
+      SYMBOL "Size=32" (1:43)
+        VECTOR "Icon" (1:44)
+      SYMBOL "Size=40" (1:45)
+        VECTOR "Icon" (1:46)
+    VARIABLE "Colors/border" (1:47)
+    ROUNDED_RECTANGLE "border" (1:48)
+    VARIABLE_SET "Size" (1:49)
+    VARIABLE "Space/200" (1:50)
+    VARIABLE "Stroke/Border" (1:51)
+    VARIABLE "Brand/100" (1:52)
+    VARIABLE "Brand/900" (1:53)
+    VARIABLE_SET "Color" (1:54)
+    VARIABLE "Icon/Brand/On Brand" (1:55)
+    VARIABLE "Gray/900" (1:56)
+    VARIABLE "White/1000" (1:57)
+    VARIABLE "Icon/Default/Default" (1:58)
+    SYMBOL "Star" (1:59)
+      VECTOR "Icon" (1:60)
+    VARIABLE_SET "Typography Primitives" (1:61)
+    VARIABLE "Weight Regular" (1:62)
+    VARIABLE_SET "Typography" (1:63)
+    VARIABLE "Body/Font Weight Regular" (1:64)
+    SYMBOL "External link" (1:65)
+      VECTOR "Icon" (1:66)
+    SYMBOL "X" (1:67)
+      VECTOR "Icon" (1:68)
+    VARIABLE "Slate/900" (1:69)
+    VARIABLE "Slate/100" (1:70)
+    VARIABLE "Border/Neutral/Default" (1:71)
+    VARIABLE "Brand/800" (1:72)
+    VARIABLE "Background/Brand/Default" (1:73)
+    VARIABLE "Border/Brand/Default" (1:74)
+    VARIABLE "Space/300" (1:75)
+    VARIABLE "Radius/200" (1:76)
+    VARIABLE "Text/Brand/On Brand" (1:77)
+    VARIABLE "Family Sans" (1:78)
+    VARIABLE "Body/Font Family" (1:79)
+    VARIABLE "Scale 03" (1:80)
+    VARIABLE "Body/Size Medium" (1:81)
+    TEXT "Single Line/Body Base" (1:82)
+    VARIABLE "Brand/300" (1:83)
+    VARIABLE "Background/Brand/Hover" (1:84)
+    VARIABLE "Gray/300" (1:85)
+    VARIABLE "Gray/700" (1:86)
+    VARIABLE "Background/Disabled/Default" (1:87)
+    VARIABLE "Gray/400" (1:88)
+    VARIABLE "Gray/600" (1:89)
+    VARIABLE "Border/Disabled/default" (1:90)
+    VARIABLE "Icon/Disabled/On Disabled" (1:91)
+    VARIABLE "Text/Disabled/On Disabled" (1:92)
+    VARIABLE "Slate/200" (1:93)
+    VARIABLE "Background/Neutral/Tertiary" (1:94)
+    VARIABLE "Slate/600" (1:95)
+    VARIABLE "Slate/500" (1:96)
+    VARIABLE "Border/Neutral/Secondary" (1:97)
+    VARIABLE "Text/Default/Default" (1:98)
+    VARIABLE "Slate/300" (1:99)
+    VARIABLE "Slate/1000" (1:100)
+    VARIABLE "Background/Neutral/Tertiary Hover" (1:101)
+    VARIABLE "Text/Neutral/Default" (1:102)
+    VARIABLE "Border/Default/Default" (1:103)
+    FRAME "Button" (1:104)
+      SYMBOL "Variant=Primary, State=Default, Size=Medium" (1:105)
+        INSTANCE "Star" (1:106) sym=1:59 overrides=1
+        TEXT "Button" (1:107)
+        INSTANCE "X" (1:108) sym=1:67 overrides=1
+      SYMBOL "Variant=Primary, State=Hover, Size=Medium" (1:109)
+        INSTANCE "Star" (1:110) sym=1:59 overrides=1
+        TEXT "Button" (1:111)
+        INSTANCE "X" (1:112) sym=1:67 overrides=1
+      SYMBOL "Variant=Primary, State=Disabled, Size=Medium" (1:113)
+        INSTANCE "Star" (1:114) sym=1:59 overrides=1
+        TEXT "Button" (1:115)
+        INSTANCE "X" (1:116) sym=1:67 overrides=1
+      SYMBOL "Variant=Neutral, State=Default, Size=Medium" (1:117)
+        INSTANCE "Star" (1:118) sym=1:59 overrides=1
+        TEXT "Button" (1:119)
+        INSTANCE "X" (1:120) sym=1:67 overrides=1
+      SYMBOL "Variant=Neutral, State=Hover, Size=Medium" (1:121)
+        INSTANCE "Star" (1:122) sym=1:59 overrides=1
+        TEXT "Button" (1:123)
+        INSTANCE "X" (1:124) sym=1:67 overrides=1
+      SYMBOL "Variant=Neutral, State=Disabled, Size=Medium" (1:125)
+        INSTANCE "Star" (1:126) sym=1:59 overrides=1
+        TEXT "Button" (1:127)
+        INSTANCE "X" (1:128) sym=1:67 overrides=1
+      SYMBOL "Variant=Subtle, State=Default, Size=Medium" (1:129)
+        INSTANCE "Star" (1:130) sym=1:59 overrides=1
+        TEXT "Button" (1:131)
+        INSTANCE "X" (1:132) sym=1:67 overrides=1
+      SYMBOL "Variant=Subtle, State=Hover, Size=Medium" (1:133)
+        INSTANCE "Star" (1:134) sym=1:59 overrides=1
+        TEXT "Button" (1:135)
+        INSTANCE "X" (1:136) sym=1:67 overrides=1
+      SYMBOL "Variant=Subtle, State=Disabled, Size=Medium" (1:137)
+        INSTANCE "Star" (1:138) sym=1:59 overrides=1
+        TEXT "Button" (1:139)
+        INSTANCE "X" (1:140) sym=1:67 overrides=1
+      SYMBOL "Variant=Primary, State=Default, Size=Small" (1:141)
+        INSTANCE "Star" (1:142) sym=1:59 overrides=1
+        TEXT "Button" (1:143)
+        INSTANCE "X" (1:144) sym=1:67 overrides=1
+      SYMBOL "Variant=Primary, State=Hover, Size=Small" (1:145)
+        INSTANCE "Star" (1:146) sym=1:59 overrides=1
+        TEXT "Button" (1:147)
+        INSTANCE "X" (1:148) sym=1:67 overrides=1
+      SYMBOL "Variant=Primary, State=Disabled, Size=Small" (1:149)
+        INSTANCE "Star" (1:150) sym=1:59 overrides=1
+        TEXT "Button" (1:151)
+        INSTANCE "X" (1:152) sym=1:67 overrides=1
+      SYMBOL "Variant=Neutral, State=Default, Size=Small" (1:153)
+        INSTANCE "Star" (1:154) sym=1:59 overrides=1
+        TEXT "Button" (1:155)
+        INSTANCE "X" (1:156) sym=1:67 overrides=1
+      SYMBOL "Variant=Neutral, State=Hover, Size=Small" (1:157)
+        INSTANCE "Star" (1:158) sym=1:59 overrides=1
+        TEXT "Button" (1:159)
+        INSTANCE "X" (1:160) sym=1:67 overrides=1
+      SYMBOL "Variant=Neutral, State=Disabled, Size=Small" (1:161)
+        INSTANCE "Star" (1:162) sym=1:59 overrides=1
+        TEXT "Button" (1:163)
+        INSTANCE "X" (1:164) sym=1:67 overrides=1
+      SYMBOL "Variant=Subtle, State=Default, Size=Small" (1:165)
+        INSTANCE "Star" (1:166) sym=1:59 overrides=1
+        TEXT "Button" (1:167)
+        INSTANCE "X" (1:168) sym=1:67 overrides=1
+      SYMBOL "Variant=Subtle, State=Hover, Size=Small" (1:169)
+        INSTANCE "Star" (1:170) sym=1:59 overrides=1
+        TEXT "Button" (1:171)
+        INSTANCE "X" (1:172) sym=1:67 overrides=1
+      SYMBOL "Variant=Subtle, State=Disabled, Size=Small" (1:173)
+        INSTANCE "Star" (1:174) sym=1:59 overrides=1
+        TEXT "Button" (1:175)
+        INSTANCE "X" (1:176) sym=1:67 overrides=1
+    SYMBOL "Arrow left" (1:177)
+      VECTOR "Icon" (1:178)
+    SYMBOL "Star" (1:179)
+      VECTOR "Icon" (1:180)
+    VARIABLE "Scale 06" (1:181)
+    VARIABLE "Gray/100" (1:182)
+    VARIABLE "Gray/800" (1:183)
+    VARIABLE "Background/Default/Secondary" (1:184)
+    VARIABLE "Scale 07" (1:185)
+    VARIABLE "Gray/200" (1:186)
+    VARIABLE "Background/Default/Secondary Hover" (1:187)
+    VARIABLE "Background/Default/Default Hover" (1:188)
+    FRAME "Icon Button" (1:189)
+      SYMBOL "Variant=Primary, State=Default, Size=Medium" (1:190)
+        INSTANCE "Star" (1:191) sym=1:179 overrides=1
+      SYMBOL "Variant=Primary, State=Default, Size=Small" (1:192)
+        INSTANCE "Star" (1:193) sym=1:179 overrides=1
+      SYMBOL "Variant=Neutral, State=Default, Size=Medium" (1:194)
+        INSTANCE "Star" (1:195) sym=1:179 overrides=1
+      SYMBOL "Variant=Neutral, State=Default, Size=Small" (1:196)
+        INSTANCE "Star" (1:197) sym=1:179 overrides=1
+      SYMBOL "Variant=Subtle, State=Default, Size=Medium" (1:198)
+        INSTANCE "Star" (1:199) sym=1:179 overrides=1
+      SYMBOL "Variant=Subtle, State=Default, Size=Small" (1:200)
+        INSTANCE "Star" (1:201) sym=1:179 overrides=1
+      SYMBOL "Variant=Primary, State=Hover, Size=Medium" (1:202)
+        INSTANCE "Star" (1:203) sym=1:179 overrides=1
+      SYMBOL "Variant=Primary, State=Hover, Size=Small" (1:204)
+        INSTANCE "Star" (1:205) sym=1:179 overrides=1
+      SYMBOL "Variant=Neutral, State=Hover, Size=Medium" (1:206)
+        INSTANCE "Star" (1:207) sym=1:179 overrides=1
+      SYMBOL "Variant=Neutral, State=Hover, Size=Small" (1:208)
+        INSTANCE "Star" (1:209) sym=1:179 overrides=1
+      SYMBOL "Variant=Subtle, State=Hover, Size=Medium" (1:210)
+        INSTANCE "Star" (1:211) sym=1:179 overrides=1
+      SYMBOL "Variant=Subtle, State=Hover, Size=Small" (1:212)
+        INSTANCE "Star" (1:213) sym=1:179 overrides=1
+      SYMBOL "Variant=Primary, State=Disabled, Size=Medium" (1:214)
+        INSTANCE "Star" (1:215) sym=1:179 overrides=1
+      SYMBOL "Variant=Primary, State=Disabled, Size=Small" (1:216)
+        INSTANCE "Star" (1:217) sym=1:179 overrides=1
+      SYMBOL "Variant=Neutral, State=Disabled, Size=Medium" (1:218)
+        INSTANCE "Star" (1:219) sym=1:179 overrides=1
+      SYMBOL "Variant=Neutral, State=Disabled, Size=Small" (1:220)
+        INSTANCE "Star" (1:221) sym=1:179 overrides=1
+      SYMBOL "Variant=Subtle, State=Disabled, Size=Medium" (1:222)
+        INSTANCE "Star" (1:223) sym=1:179 overrides=1
+      SYMBOL "Variant=Subtle, State=Disabled, Size=Small" (1:224)
+        INSTANCE "Star" (1:225) sym=1:179 overrides=1
+    SYMBOL "Send" (1:226)
+      VECTOR "Icon" (1:227)
+    SYMBOL "Chevron left" (1:228)
+      VECTOR "Icon" (1:229)
+    SYMBOL "Chevron right" (1:230)
+      VECTOR "Icon" (1:231)
+    SYMBOL "Chevron down" (1:232)
+      VECTOR "Icon" (1:233)
+    FRAME ".suggestion" (1:234)
+      SYMBOL "step=1" (1:235)
+        FRAME "Panel Header" (1:236)
+          FRAME "Frame 26" (1:237)
+            INSTANCE ".icon-indicator" (1:238) sym=1:16
+            TEXT "Adapt to current deck" (1:239)
+            TEXT "Drive more clicks to CTA" (1:240)
+          FRAME "Frame 6632" (1:241)
+            INSTANCE "More vertical" (1:242) sym=1:35 overrides=2
+        LINE "Line 1" (1:243)
+        FRAME "Frame 6558" (1:244)
+          ROUNDED_RECTANGLE "image 377" (1:245)
+          FRAME "Frame 6556" (1:246)
+            TEXT "Global spread" (1:247)
+        FRAME "Frame 4541" (1:248)
+          FRAME "Frame 18" (1:249)
+            FRAME "Frame 64" (1:250)
+              FRAME "Accordion Item" (1:251)
+                FRAME "Button" (1:252)
+                  INSTANCE "Star" (1:253) sym=1:59 overrides=2
+                  TEXT "Refine it" (1:254)
+                FRAME "Frame 6561" (1:255)
+                  INSTANCE "Button" (1:256) sym=1:141 overrides=5
+      SYMBOL "step=type" (1:257)
+        FRAME "Panel Header" (1:258)
+          FRAME "Frame 26" (1:259)
+            INSTANCE ".icon-indicator" (1:260) sym=1:16
+            TEXT "Adapt to current deck" (1:261)
+            TEXT "Drive more clicks to CTA" (1:262)
+          INSTANCE "More vertical" (1:263) sym=1:35 overrides=2
+        LINE "Line 1" (1:264)
+        FRAME "Frame 6558" (1:265)
+          ROUNDED_RECTANGLE "image 377" (1:266)
+          FRAME "Frame 6556" (1:267)
+            TEXT "Global spread" (1:268)
+        FRAME "Frame 4541" (1:269)
+          FRAME "Frame 18" (1:270)
+            FRAME "Accordion Item" (1:271)
+              FRAME "Frame 6558" (1:272)
+                INSTANCE "Icon Button" (1:273) sym=1:196 overrides=3
+                TEXT "|" (1:274)
+            INSTANCE "Icon Button" (1:275) sym=1:220 overrides=2
+      SYMBOL "step=filled" (1:276)
+        FRAME "Panel Header" (1:277)
+          FRAME "Frame 26" (1:278)
+            INSTANCE ".icon-indicator" (1:279) sym=1:16
+            TEXT "Adapt to current deck" (1:280)
+            TEXT "Drive more clicks to CTA" (1:281)
+          INSTANCE "More vertical" (1:282) sym=1:35 overrides=2
+        LINE "Line 1" (1:283)
+        FRAME "Frame 6558" (1:284)
+          ROUNDED_RECTANGLE "image 377" (1:285)
+          FRAME "Frame 6556" (1:286)
+            TEXT "Global spread" (1:287)
+        FRAME "Frame 4541" (1:288)
+          FRAME "Frame 18" (1:289)
+            FRAME "Accordion Item" (1:290)
+              FRAME "Frame 6558" (1:291)
+                INSTANCE "Icon Button" (1:292) sym=1:196 overrides=3
+                TEXT "Make it in my brownish colors" (1:293)
+            INSTANCE "Icon Button" (1:294) sym=1:196 overrides=2
+      SYMBOL "step=step 2" (1:295)
+        FRAME "Panel Header" (1:296)
+          FRAME "Frame 26" (1:297)
+            INSTANCE ".icon-indicator" (1:298) sym=1:16
+            TEXT "Make it in my brownish colors" (1:299)
+            TEXT "Drive more clicks to CTA" (1:300)
+          FRAME "Frame 6576" (1:301)
+            FRAME "Frame 6559" (1:302)
+              INSTANCE "Chevron left" (1:303) sym=1:228 overrides=2
+              TEXT "2/2" (1:304)
+              INSTANCE "Chevron right" (1:305) sym=1:230 overrides=2
+            INSTANCE "More vertical" (1:306) sym=1:35 overrides=2
+        LINE "Line 1" (1:307)
+        FRAME "Frame 6559" (1:308)
+          ROUNDED_RECTANGLE "image 377" (1:309)
+          FRAME "Frame 6556" (1:310)
+            TEXT "Global spread" (1:311)
+        FRAME "Frame 6558" (1:312)
+          FRAME "Frame 18" (1:313)
+            FRAME "Frame 64" (1:314)
+              FRAME "Accordion Item" (1:315)
+                FRAME "Button" (1:316)
+                  INSTANCE "Star" (1:317) sym=1:59 overrides=2
+                  TEXT "Refine it" (1:318)
+                INSTANCE "Button" (1:319) sym=1:141 overrides=3
+      SYMBOL "step=step 1" (1:320)
+        FRAME "Panel Header" (1:321)
+          FRAME "Frame 26" (1:322)
+            INSTANCE ".icon-indicator" (1:323) sym=1:16
+            TEXT "Adapt to current deck" (1:324)
+            TEXT "Drive more clicks to CTA" (1:325)
+          FRAME "Frame 6577" (1:326)
+            FRAME "Frame 6559" (1:327)
+              INSTANCE "Chevron left" (1:328) sym=1:228 overrides=2
+              TEXT "1/2" (1:329)
+              INSTANCE "Chevron right" (1:330) sym=1:230 overrides=2
+            INSTANCE "More vertical" (1:331) sym=1:35 overrides=2
+        LINE "Line 1" (1:332)
+        FRAME "Frame 6559" (1:333)
+          ROUNDED_RECTANGLE "image 377" (1:334)
+          FRAME "Frame 6556" (1:335)
+            TEXT "Global spread" (1:336)
+        FRAME "Frame 6558" (1:337)
+          FRAME "Frame 18" (1:338)
+            FRAME "Frame 64" (1:339)
+              FRAME "Accordion Item" (1:340)
+                FRAME "Frame 6562" (1:341)
+                  FRAME "Button" (1:342)
+                    INSTANCE "Star" (1:343) sym=1:59 overrides=2
+                    TEXT "Refine it" (1:344)
+                INSTANCE "Button" (1:345) sym=1:141 overrides=3
+      SYMBOL "step=generating in progress" (1:346)
+        FRAME "Panel Header" (1:347)
+          FRAME "Frame 26" (1:348)
+            INSTANCE ".icon-indicator" (1:349) sym=1:18
+            TEXT "Make it in my brownish colors" (1:350)
+            TEXT "Drive more clicks to CTA" (1:351)
+          INSTANCE "More vertical" (1:352) sym=1:35 overrides=2
+        LINE "Line 1" (1:353)
+        FRAME "Frame 6559" (1:354)
+          FRAME "Frame 6617" (1:355)
+            ROUNDED_RECTANGLE "image 377" (1:356)
+            FRAME "Frame 6556" (1:357)
+              TEXT "Global spread" (1:358)
+            ROUNDED_RECTANGLE "Rectangle 9" (1:359)
+        FRAME "Frame 6558" (1:360)
+          FRAME "Frame 18" (1:361)
+            FRAME "Frame 64" (1:362)
+              FRAME "Accordion Item" (1:363)
+                FRAME "Button" (1:364)
+                  INSTANCE "Star" (1:365) sym=1:59 overrides=2
+                  FRAME "player-stop 1" (1:366)
+                    VECTOR "Vector" (1:367)
+                    VECTOR "Vector" (1:368)
+                  TEXT "Stop generating" (1:369)
+    SYMBOL "Arrow left" (1:370)
+      VECTOR "Icon" (1:371)
+    ROUNDED_RECTANGLE "gradient dark" (1:372)
+    FRAME ".split-btn-suggestion" (1:373)
+      SYMBOL "state=empty" (1:374)
+        FRAME "Panel Header" (1:375)
+          FRAME "Frame 6637" (1:376)
+            VECTOR "Vector" (1:377)
+          TEXT "Suggested actions" (1:378)
+          INSTANCE "Chevron down" (1:379) sym=1:232 overrides=2
+        LINE "Line 1" (1:380)
+      SYMBOL "state=Default" (1:381)
+        FRAME "Panel Header" (1:382)
+          FRAME "Frame 6551" (1:383)
+            FRAME "Frame 4539" (1:384)
+              FRAME "Frame" (1:385)
+                VECTOR "Vector" (1:386)
+                INSTANCE "ai-vector" (1:387) sym=1:13
+            TEXT "Adapt to current deck" (1:388)
+          VECTOR "Vector 5" (1:389)
+          FRAME "Frame 4540" (1:390)
+            FRAME "Frame" (1:391)
+              INSTANCE "Chevron down" (1:392) sym=1:232 overrides=2
+        LINE "Line 1" (1:393)
+      SYMBOL "state=l hover" (1:394)
+        FRAME "Panel Header" (1:395)
+          FRAME "Frame 6552" (1:396)
+            FRAME "Frame 4539" (1:397)
+              FRAME "Frame" (1:398)
+                VECTOR "Vector" (1:399)
+                INSTANCE "ai-vector" (1:400) sym=1:13 overrides=1
+            TEXT "Adapt to current deck" (1:401)
+          VECTOR "Vector 5" (1:402)
+          FRAME "Frame 4540" (1:403)
+            FRAME "Frame" (1:404)
+              INSTANCE "Chevron down" (1:405) sym=1:232 overrides=2
+        LINE "Line 1" (1:406)
+      SYMBOL "state=state3" (1:407)
+        FRAME "Panel Header" (1:408)
+          FRAME "Frame 6552" (1:409)
+            FRAME "Frame 4539" (1:410)
+              FRAME "Frame" (1:411)
+                VECTOR "Vector" (1:412)
+                INSTANCE "ai-vector" (1:413) sym=1:13
+            TEXT "Adapt to current deck" (1:414)
+          VECTOR "Vector 5" (1:415)
+          FRAME "Frame 4540" (1:416)
+            FRAME "Frame" (1:417)
+              INSTANCE "Chevron down" (1:418) sym=1:232 overrides=2
+        LINE "Line 1" (1:419)
+    FRAME "X" (1:420)
+      SYMBOL "Size=48" (1:421)
+        VECTOR "Icon" (1:422)
+      SYMBOL "Size=16" (1:423)
+        VECTOR "Icon" (1:424)
+      SYMBOL "Size=20" (1:425)
+        VECTOR "Icon" (1:426)
+      SYMBOL "Size=24" (1:427)
+        VECTOR "Icon" (1:428)
+      SYMBOL "Size=32" (1:429)
+        VECTOR "Icon" (1:430)
+      SYMBOL "Size=40" (1:431)
+        VECTOR "Icon" (1:432)
+    FRAME ".ai-tag" (1:433)
+      SYMBOL "Property 1=idle" (1:434)
+        FRAME "Frame 6637" (1:435)
+          VECTOR "Vector" (1:436)
+        TEXT "Compare to earlier version" (1:437)
+        INSTANCE "X" (1:438) sym=1:421 overrides=2
+      SYMBOL "Property 1=hover" (1:439)
+        FRAME "Frame 6637" (1:440)
+          VECTOR "Vector" (1:441)
+        TEXT "Compare to earlier version" (1:442)
+        INSTANCE "X" (1:443) sym=1:421 overrides=2
+    FRAME "nav" (1:444)
+      SYMBOL "Property 1=Default" (1:445)
+        ROUNDED_RECTANGLE "image 298" (1:446)
+        FRAME "Frame 6603" (1:447)
+          INSTANCE ".split-btn-suggestion" (1:448) sym=1:374
+          FRAME "Frame 6599" (1:449)
+            TEXT "Total: 4 edits" (1:450)
+            INSTANCE "Chevron down" (1:451) sym=1:232 overrides=2
+            INSTANCE "Chevron down" (1:452) sym=1:232 overrides=2
+        FRAME "Frame 6633" (1:453)
+          ROUNDED_RECTANGLE "image 397" (1:454)
+          ROUNDED_RECTANGLE "image 396" (1:455)
+          ROUNDED_RECTANGLE "image 395" (1:456)
+          ROUNDED_RECTANGLE "image 398" (1:457)
+          FRAME "Frame 6602" (1:458)
+            LINE "Line 9" (1:459)
+      SYMBOL "Property 1=Variant2" (1:460)
+        ROUNDED_RECTANGLE "image 298" (1:461)
+        FRAME "Frame 6603" (1:462)
+          FRAME "Frame 6603" (1:463)
+            FRAME "Frame 6600" (1:464)
+              FRAME "Frame 6590" (1:465)
+                INSTANCE ".ai-tag" (1:466) sym=1:434 overrides=1
+                INSTANCE ".ai-tag" (1:467) sym=1:434 overrides=1
+                INSTANCE ".ai-tag" (1:468) sym=1:434 overrides=1
+              INSTANCE "Chevron right" (1:469) sym=1:230 overrides=2
+            FRAME "Frame 6599" (1:470)
+              TEXT "Total: 4 edits" (1:471)
+              INSTANCE "Chevron down" (1:472) sym=1:232 overrides=2
+              INSTANCE "Chevron down" (1:473) sym=1:232 overrides=2
+          FRAME "Frame 6599" (1:474)
+            TEXT "Total: 4 edits" (1:475)
+            INSTANCE "Chevron down" (1:476) sym=1:232 overrides=2
+            INSTANCE "Chevron down" (1:477) sym=1:232 overrides=2
+        FRAME "Frame 6633" (1:478)
+          ROUNDED_RECTANGLE "image 397" (1:479)
+          ROUNDED_RECTANGLE "image 396" (1:480)
+          ROUNDED_RECTANGLE "image 395" (1:481)
+          ROUNDED_RECTANGLE "image 398" (1:482)
+          FRAME "Frame 6602" (1:483)
+            LINE "Line 9" (1:484)
+    TEXT "Body Base" (1:485)
+    VARIABLE "Gray/500" (1:486)
+    VARIABLE "White/500" (1:487)
+    VARIABLE "Text/Default/Secondary" (1:488)
+    VARIABLE "Background/Default/Default" (1:489)
+    VARIABLE "Space/400" (1:490)
+    VARIABLE "Depth/0" (1:491)
+    VARIABLE "Black/100" (1:492)
+    VARIABLE "Depth/100" (1:493)
+    VARIABLE "Depth/025" (1:494)
+    VARIABLE "Black/200" (1:495)
+    ROUNDED_RECTANGLE "Drop Shadow/200" (1:496)
+    VARIABLE "Weight Semibold" (1:497)
+    VARIABLE "Body/Font Weight Strong" (1:498)
+    TEXT "Body Strong" (1:499)
+    VARIABLE "White/400" (1:500)
+    VARIABLE "Text/Default/Tertiary" (1:501)
+    VARIABLE "Red/700" (1:502)
+    VARIABLE "Red/200" (1:503)
+    VARIABLE "Border/Danger/Default" (1:504)
+    VARIABLE "Text/Danger/Default" (1:505)
+    VARIABLE "Text/Disabled/Default" (1:506)
+    FRAME "Select Field" (1:507)
+      SYMBOL "State=Default, Value Type=Default" (1:508)
+        TEXT "Label" (1:509)
+        TEXT "Description" (1:510)
+        FRAME "Select" (1:511)
+          TEXT "Value" (1:512)
+          INSTANCE "Chevron down" (1:513) sym=1:232 overrides=1
+          FRAME "Options" (1:514)
+            TEXT "Hello World" (1:515)
+            TEXT "Option 2" (1:516)
+            TEXT "Option 3" (1:517)
+            TEXT "Option 4" (1:518)
+            TEXT "Option 5" (1:519)
+      SYMBOL "State=Default, Value Type=Placeholder" (1:520)
+        TEXT "Label" (1:521)
+        TEXT "Description" (1:522)
+        FRAME "Select" (1:523)
+          TEXT "Value" (1:524)
+          INSTANCE "Chevron down" (1:525) sym=1:232 overrides=1
+          FRAME "Options" (1:526)
+            TEXT "Hello World" (1:527)
+            TEXT "Option 2" (1:528)
+            TEXT "Option 3" (1:529)
+            TEXT "Option 4" (1:530)
+            TEXT "Option 5" (1:531)
+      SYMBOL "State=Error, Value Type=Default" (1:532)
+        TEXT "Label" (1:533)
+        TEXT "Description" (1:534)
+        FRAME "Select" (1:535)
+          TEXT "Value" (1:536)
+          INSTANCE "Chevron down" (1:537) sym=1:232 overrides=1
+          FRAME "Options" (1:538)
+            TEXT "Hello World" (1:539)
+            TEXT "Option 2" (1:540)
+            TEXT "Option 3" (1:541)
+            TEXT "Option 4" (1:542)
+            TEXT "Option 5" (1:543)
+        TEXT "Error" (1:544)
+      SYMBOL "State=Error, Value Type=Placeholder" (1:545)
+        TEXT "Label" (1:546)
+        TEXT "Description" (1:547)
+        FRAME "Select" (1:548)
+          TEXT "Value" (1:549)
+          INSTANCE "Chevron down" (1:550) sym=1:232 overrides=1
+          FRAME "Options" (1:551)
+            TEXT "Hello World" (1:552)
+            TEXT "Option 2" (1:553)
+            TEXT "Option 3" (1:554)
+            TEXT "Option 4" (1:555)
+            TEXT "Option 5" (1:556)
+        TEXT "Error" (1:557)
+      SYMBOL "State=Disabled, Value Type=Default" (1:558)
+        TEXT "Label" (1:559)
+        TEXT "Description" (1:560)
+        FRAME "Select" (1:561)
+          TEXT "Value" (1:562)
+          INSTANCE "Chevron down" (1:563) sym=1:232 overrides=2
+      SYMBOL "State=Disabled, Value Type=Placeholder" (1:564)
+        TEXT "Label" (1:565)
+        TEXT "Description" (1:566)
+        FRAME "Select" (1:567)
+          TEXT "Value" (1:568)
+          INSTANCE "Chevron down" (1:569) sym=1:232 overrides=2
+    SYMBOL "Chevron right" (1:570)
+      VECTOR "Icon" (1:571)
+    FRAME ".version-history-item" (1:572)
+      SYMBOL "state=idle" (1:573)
+        FRAME "Frame 6505" (1:574)
+          TEXT "June 12 ,4:38PM" (1:575)
+          INSTANCE "Chevron right" (1:576) sym=1:570 overrides=2
+        FRAME "Frame 6506" (1:577)
+          FRAME "Frame 6502" (1:578)
+            TEXT "S" (1:579)
+          FRAME "Frame 6518" (1:580)
+            TEXT "Shani gurevich" (1:581)
+            TEXT "•" (1:582)
+            TEXT "4 changes" (1:583)
+      SYMBOL "state=hover" (1:584)
+        FRAME "Frame 6505" (1:585)
+          TEXT "June 12 ,4:38PM" (1:586)
+          FRAME "Frame 6518" (1:587)
+            INSTANCE "More vertical" (1:588) sym=1:35 overrides=2
+            INSTANCE "Chevron right" (1:589) sym=1:570 overrides=2
+        FRAME "Frame 6506" (1:590)
+          FRAME "Frame 6502" (1:591)
+            TEXT "S" (1:592)
+          FRAME "Frame 6518" (1:593)
+            TEXT "Shani gurevich" (1:594)
+            TEXT "•" (1:595)
+            TEXT "4 changes" (1:596)
+      SYMBOL "state=selected" (1:597)
+        FRAME "Frame 6505" (1:598)
+          TEXT "June 12 ,4:38PM" (1:599)
+          FRAME "Frame 6517" (1:600)
+            INSTANCE "More vertical" (1:601) sym=1:35 overrides=2
+            INSTANCE "Chevron right" (1:602) sym=1:570 overrides=2
+        FRAME "Frame 6506" (1:603)
+          FRAME "Frame 6502" (1:604)
+            TEXT "S" (1:605)
+          FRAME "Frame 6518" (1:606)
+            TEXT "Shani gurevich" (1:607)
+            TEXT "•" (1:608)
+            TEXT "4 changes" (1:609)
+    SYMBOL "Check" (1:610)
+      VECTOR "Icon" (1:611)
+    ROUNDED_RECTANGLE "shadow real" (1:612)
+    SYMBOL ".suggestion-search" (1:613)
+      FRAME "Frame 6574" (1:614)
+        FRAME "Panel Header" (1:615)
+          FRAME "Frame 27" (1:616)
+            INSTANCE ".icon-indicator" (1:617) sym=1:16
+            TEXT "Adapt to current deck" (1:618)
+            TEXT "Drive more clicks to CTA" (1:619)
+      FRAME "Frame 6552" (1:620)
+        FRAME "Frame 17" (1:621)
+          FRAME "Frame 64" (1:622)
+            FRAME "Accordion Item" (1:623)
+              TEXT "Add any instruction..." (1:624)
+      LINE "Line 1" (1:625)
+      FRAME "Frame 6575" (1:626)
+        FRAME "Frame 4542" (1:627)
+          INSTANCE ".ai-tag" (1:628) sym=1:434 overrides=2
+          INSTANCE ".ai-tag" (1:629) sym=1:434 overrides=2
+          INSTANCE ".ai-tag" (1:630) sym=1:434 overrides=2
+      FRAME "Frame 4541" (1:631)
+        FRAME "Frame 18" (1:632)
+          FRAME "Frame 64" (1:633)
+            FRAME "Accordion Item" (1:634)
+              FRAME "Frame 6561" (1:635)
+                INSTANCE "Button" (1:636) sym=1:141 overrides=4

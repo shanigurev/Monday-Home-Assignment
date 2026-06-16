@@ -1,0 +1,1035 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prototype flows</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@400;500&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="flow-switcher" aria-label="Prototype flows">
+    <div class="flow-switcher__card">
+      <button
+        class="flow-switcher__toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="flow-switcher-menu"
+      >
+        <span class="flow-switcher__label flow-switcher__label--collapsed">1. Element inline suggestion</span>
+        <span class="flow-switcher__label flow-switcher__label--expanded">Prototype flows</span>
+        <svg class="flow-switcher__chevron" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
+          <path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+
+      <div class="flow-switcher__panel" id="flow-switcher-menu" hidden>
+        <div class="flow-switcher__divider" aria-hidden="true"></div>
+        <menu class="flow-switcher__menu">
+          <li>
+            <button
+              class="flow-switcher__option flow-switcher__option--active"
+              type="button"
+              data-flow-target="1"
+              aria-current="true"
+            >1. Element inline suggestion</button>
+          </li>
+          <li>
+            <button
+              class="flow-switcher__option"
+              type="button"
+              data-flow-target="2"
+              aria-current="false"
+            >2. Cross-versions suggestions</button>
+          </li>
+          <li>
+            <button
+              class="flow-switcher__option"
+              type="button"
+              data-flow-target="3"
+              aria-current="false"
+            >3. History-aware suggestion</button>
+          </li>
+        </menu>
+      </div>
+    </div>
+  </nav>
+
+  <div class="flow-view flow-view--active" id="flow-1" data-flow="1">
+  <div class="viewport">
+    <div class="viewport__stage">
+    <!-- Version history pre-flow (Frame 6633) -->
+    <div class="vh-flow vh-flow--stage-1" data-vh-stage="1" data-figma-frame="Frame 6633">
+      <img
+        class="vh-flow__bg"
+        src="assets/frame-6633.svg"
+        alt=""
+        width="1551"
+        height="784"
+        draggable="false"
+      >
+
+      <div class="vh-flow__slide-wrap" aria-hidden="true">
+        <img
+          class="vh-flow__slide"
+          src="assets/frame-6640-slide.png"
+          data-slide-default="assets/frame-6640-slide.png"
+          data-slide-edit="assets/image-373.png"
+          data-slide-replaced="assets/slide-373-replaced.png"
+          alt=""
+          width="962"
+          height="544"
+          draggable="false"
+        >
+        <div class="vh-flow__selection-box selection-box">
+          <span class="handle handle-tl"></span>
+          <span class="handle handle-tm"></span>
+          <span class="handle handle-tr"></span>
+          <span class="handle handle-ml"></span>
+          <span class="handle handle-mr"></span>
+          <span class="handle handle-bl"></span>
+          <span class="handle handle-bm"></span>
+          <span class="handle handle-br"></span>
+        </div>
+      </div>
+
+      <div class="vh-flow__overlay">
+        <div class="vh-nav-group" data-vh-nav-expanded="true">
+          <div class="vh-nav-group__chips">
+            <button class="vh-nav-chip vh-nav-chip--track" type="button" data-vh-action="track">
+              <span class="vh-nav-chip__star" aria-hidden="true">
+                <svg viewBox="0 0 12 12" fill="none">
+                  <path d="M2.21588 5.83916C2.09971 5.80288 2.09892 5.6298 2.21476 5.59247C2.38417 5.53787 2.55232 5.47941 2.71909 5.41712C4.13293 4.87975 4.86008 4.16051 5.39011 2.72735C5.45079 2.56055 5.50747 2.39233 5.56009 2.22285C5.59634 2.1066 5.77105 2.10581 5.80835 2.22176C5.86252 2.39076 5.92073 2.55842 5.98291 2.72526C6.5259 4.1524 7.26012 4.86556 8.67822 5.39008C8.83818 5.44897 9.00738 5.5061 9.18588 5.56149C9.30199 5.59755 9.30278 5.76969 9.18702 5.80736C9.01704 5.86172 8.84826 5.92037 8.68091 5.98288C7.26707 6.52025 6.53992 7.23949 6.00989 8.67265C5.94921 8.83945 5.89253 9.00767 5.83991 9.17715C5.80366 9.2934 5.62895 9.29419 5.59165 9.17824C5.53748 9.00924 5.47927 8.84158 5.41709 8.67474C4.8741 7.2476 4.13988 6.53544 2.72178 6.01092C2.56145 5.95115 2.39186 5.89222 2.21588 5.83916Z" fill="#10111D"/>
+                </svg>
+              </span>
+              <span class="vh-nav-chip__label">Track down element</span>
+            </button>
+
+            <button class="vh-nav-chip vh-nav-chip--turning" type="button" data-vh-action="turning">
+              <span class="vh-nav-chip__star" aria-hidden="true">
+                <svg viewBox="0 0 12 12" fill="none">
+                  <path d="M2.21588 5.83916C2.09971 5.80288 2.09892 5.6298 2.21476 5.59247C2.38417 5.53787 2.55232 5.47941 2.71909 5.41712C4.13293 4.87975 4.86008 4.16051 5.39011 2.72735C5.45079 2.56055 5.50747 2.39233 5.56009 2.22285C5.59634 2.1066 5.77105 2.10581 5.80835 2.22176C5.86252 2.39076 5.92073 2.55842 5.98291 2.72526C6.5259 4.1524 7.26012 4.86556 8.67822 5.39008C8.83818 5.44897 9.00738 5.5061 9.18588 5.56149C9.30199 5.59755 9.30278 5.76969 9.18702 5.80736C9.01704 5.86172 8.84826 5.92037 8.68091 5.98288C7.26707 6.52025 6.53992 7.23949 6.00989 8.67265C5.94921 8.83945 5.89253 9.00767 5.83991 9.17715C5.80366 9.2934 5.62895 9.29419 5.59165 9.17824C5.53748 9.00924 5.47927 8.84158 5.41709 8.67474C4.8741 7.2476 4.13988 6.53544 2.72178 6.01092C2.56145 5.95115 2.39186 5.89222 2.21588 5.83916Z" fill="#10111D"/>
+                </svg>
+              </span>
+              <span class="vh-nav-chip__label">Find key turning points</span>
+            </button>
+
+            <button class="vh-nav-chip vh-nav-chip--evolution" type="button" data-vh-action="evolution">
+              <span class="vh-nav-chip__star" aria-hidden="true">
+                <svg viewBox="0 0 12 12" fill="none">
+                  <path d="M2.21588 5.83916C2.09971 5.80288 2.09892 5.6298 2.21476 5.59247C2.38417 5.53787 2.55232 5.47941 2.71909 5.41712C4.13293 4.87975 4.86008 4.16051 5.39011 2.72735C5.45079 2.56055 5.50747 2.39233 5.56009 2.22285C5.59634 2.1066 5.77105 2.10581 5.80835 2.22176C5.86252 2.39076 5.92073 2.55842 5.98291 2.72526C6.5259 4.1524 7.26012 4.86556 8.67822 5.39008C8.83818 5.44897 9.00738 5.5061 9.18588 5.56149C9.30199 5.59755 9.30278 5.76969 9.18702 5.80736C9.01704 5.86172 8.84826 5.92037 8.68091 5.98288C7.26707 6.52025 6.53992 7.23949 6.00989 8.67265C5.94921 8.83945 5.89253 9.00767 5.83991 9.17715C5.80366 9.2934 5.62895 9.29419 5.59165 9.17824C5.53748 9.00924 5.47927 8.84158 5.41709 8.67474C4.8741 7.2476 4.13988 6.53544 2.72178 6.01092C2.56145 5.95115 2.39186 5.89222 2.21588 5.83916Z" fill="#10111D"/>
+                </svg>
+              </span>
+              <span class="vh-nav-chip__label">Analyze project evolution</span>
+            </button>
+          </div>
+
+          <button
+            class="vh-nav-chip vh-nav-chip--condensed"
+            type="button"
+            aria-expanded="false"
+            aria-label="Expand suggested actions"
+            data-vh-action="nav-toggle"
+          >
+            <span class="vh-nav-chip__star" aria-hidden="true">
+              <svg viewBox="0 0 12 12" fill="none">
+                <path d="M2.21588 5.83916C2.09971 5.80288 2.09892 5.6298 2.21476 5.59247C2.38417 5.53787 2.55232 5.47941 2.71909 5.41712C4.13293 4.87975 4.86008 4.16051 5.39011 2.72735C5.45079 2.56055 5.50747 2.39233 5.56009 2.22285C5.59634 2.1066 5.77105 2.10581 5.80835 2.22176C5.86252 2.39076 5.92073 2.55842 5.98291 2.72526C6.5259 4.1524 7.26012 4.86556 8.67822 5.39008C8.83818 5.44897 9.00738 5.5061 9.18588 5.56149C9.30199 5.59755 9.30278 5.76969 9.18702 5.80736C9.01704 5.86172 8.84826 5.92037 8.68091 5.98288C7.26707 6.52025 6.53992 7.23949 6.00989 8.67265C5.94921 8.83945 5.89253 9.00767 5.83991 9.17715C5.80366 9.2934 5.62895 9.29419 5.59165 9.17824C5.53748 9.00924 5.47927 8.84158 5.41709 8.67474C4.8741 7.2476 4.13988 6.53544 2.72178 6.01092C2.56145 5.95115 2.39186 5.89222 2.21588 5.83916Z" fill="#10111D"/>
+              </svg>
+            </span>
+            <span class="vh-nav-chip__label">Suggested actions</span>
+            <span class="vh-nav-chip__chevron" aria-hidden="true">
+              <svg viewBox="0 0 16 16" fill="none">
+                <path d="M6 4L10 8L6 12" stroke="#454746" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </span>
+          </button>
+
+          <button
+            class="vh-nav-group__toggle"
+            type="button"
+            aria-expanded="true"
+            aria-label="Collapse suggested actions"
+            data-vh-action="nav-toggle"
+          >
+            <svg class="vh-nav-group__chevron vh-nav-group__chevron--collapse" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M10 4L6 8L10 12" stroke="#454746" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </div>
+
+        <div class="vh-adapt-btn-wrap vh-adapt-btn-wrap--hint" style="left:495px;top:403px">
+          <span class="vh-onboard-hint" role="status" aria-label="Click Adapt to current deck">
+            <svg class="vh-onboard-hint__cursor" width="20" height="24" viewBox="0 0 20 24" fill="none" aria-hidden="true">
+              <path d="M1.25 1.25L1.25 19.75L6.5 14.5L9.75 22.25L12.25 21.25L9 13.5L16.25 13.5L1.25 1.25Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.25" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <div class="vh-adapt-btn">
+            <button class="vh-adapt-btn__main" type="button" data-vh-action="adapt">
+              <span class="vh-adapt-btn__star" aria-hidden="true">
+                <svg viewBox="0 0 20 20" fill="none">
+                  <path d="M3.69313 9.73193C3.49951 9.67147 3.4982 9.383 3.69127 9.32078C3.97361 9.22978 4.25386 9.13235 4.53182 9.02854C6.88821 8.13291 8.10014 6.93418 8.98352 4.54558C9.08465 4.26758 9.17911 3.98724 9.26682 3.7048C9.32724 3.51027 9.61841 3.50895 9.68059 3.70293C9.77087 3.98456 9.86787 4.26403 9.97151 4.5411C10.8765 6.92066 12.1002 8.10926 14.4637 8.98347C14.7303 9.08162 15.0123 9.17684 15.3098 9.26915C15.5033 9.3292 15.5046 9.61615 15.3117 9.67827C15.0284 9.76954 14.7471 9.86729 14.4682 9.97146C12.1118 10.8671 10.899 12.0658 10.0165 14.4544C9.91537 14.7324 9.82091 15.0128 9.7332 15.2952C9.67278 15.4897 9.38161 15.4911 9.31943 15.2971C9.22915 15.0154 9.13215 14.736 9.02851 14.4589C8.12348 12.0784 6.89979 10.8907 4.5363 10.0165C4.25742 9.91525 3.97629 9.82036 3.69313 9.73193Z" fill="#10111D"/>
+                </svg>
+              </span>
+              <span class="vh-adapt-btn__label">Adapt to current deck</span>
+            </button>
+            <span class="vh-adapt-btn__divider" aria-hidden="true"></span>
+            <button
+              class="vh-adapt-btn__chevron"
+              type="button"
+              data-vh-action="adapt-menu-toggle"
+              aria-label="Show more adapt actions"
+              aria-expanded="false"
+              aria-haspopup="menu"
+            >
+              <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M4 6L8 10L12 6" stroke="#10111D" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </div>
+
+          <menu class="vh-adapt-menu" aria-label="Adapt actions" hidden>
+            <li>
+              <button class="vh-adapt-menu__item" type="button">
+                <span class="vh-adapt-menu__star" aria-hidden="true">
+                  <svg viewBox="0 0 12 12" fill="none">
+                    <path d="M2.21588 5.83916C2.09971 5.80288 2.09892 5.6298 2.21476 5.59247C2.38417 5.53787 2.55232 5.47941 2.71909 5.41712C4.13293 4.87975 4.86008 4.16051 5.39011 2.72735C5.45079 2.56055 5.50747 2.39233 5.56009 2.22285C5.59634 2.1066 5.77105 2.10581 5.80835 2.22176C5.86252 2.39076 5.92073 2.55842 5.98291 2.72526C6.5259 4.1524 7.26012 4.86556 8.67822 5.39008C8.83818 5.44897 9.00738 5.5061 9.18588 5.56149C9.30199 5.59755 9.30278 5.76969 9.18702 5.80736C9.01704 5.86172 8.84826 5.92037 8.68091 5.98288C7.26707 6.52025 6.53992 7.23949 6.00989 8.67265C5.94921 8.83945 5.89253 9.00767 5.83991 9.17715C5.80366 9.2934 5.62895 9.29419 5.59165 9.17824C5.53748 9.00924 5.47927 8.84158 5.41709 8.67474C4.8741 7.2476 4.13988 6.53544 2.72178 6.01092C2.56145 5.95115 2.39186 5.89222 2.21588 5.83916Z" fill="currentColor"/>
+                  </svg>
+                </span>
+                <span class="vh-adapt-menu__label">Analyze evolution</span>
+              </button>
+            </li>
+            <li>
+              <button class="vh-adapt-menu__item" type="button">
+                <span class="vh-adapt-menu__star" aria-hidden="true">
+                  <svg viewBox="0 0 12 12" fill="none">
+                    <path d="M2.21588 5.83916C2.09971 5.80288 2.09892 5.6298 2.21476 5.59247C2.38417 5.53787 2.55232 5.47941 2.71909 5.41712C4.13293 4.87975 4.86008 4.16051 5.39011 2.72735C5.45079 2.56055 5.50747 2.39233 5.56009 2.22285C5.59634 2.1066 5.77105 2.10581 5.80835 2.22176C5.86252 2.39076 5.92073 2.55842 5.98291 2.72526C6.5259 4.1524 7.26012 4.86556 8.67822 5.39008C8.83818 5.44897 9.00738 5.5061 9.18588 5.56149C9.30199 5.59755 9.30278 5.76969 9.18702 5.80736C9.01704 5.86172 8.84826 5.92037 8.68091 5.98288C7.26707 6.52025 6.53992 7.23949 6.00989 8.67265C5.94921 8.83945 5.89253 9.00767 5.83991 9.17715C5.80366 9.2934 5.62895 9.29419 5.59165 9.17824C5.53748 9.00924 5.47927 8.84158 5.41709 8.67474C4.8741 7.2476 4.13988 6.53544 2.72178 6.01092C2.56145 5.95115 2.39186 5.89222 2.21588 5.83916Z" fill="currentColor"/>
+                  </svg>
+                </span>
+                <span class="vh-adapt-menu__label">Find similar</span>
+              </button>
+            </li>
+            <li>
+              <button class="vh-adapt-menu__item" type="button">
+                <span class="vh-adapt-menu__star" aria-hidden="true">
+                  <svg viewBox="0 0 12 12" fill="none">
+                    <path d="M2.21588 5.83916C2.09971 5.80288 2.09892 5.6298 2.21476 5.59247C2.38417 5.53787 2.55232 5.47941 2.71909 5.41712C4.13293 4.87975 4.86008 4.16051 5.39011 2.72735C5.45079 2.56055 5.50747 2.39233 5.56009 2.22285C5.59634 2.1066 5.77105 2.10581 5.80835 2.22176C5.86252 2.39076 5.92073 2.55842 5.98291 2.72526C6.5259 4.1524 7.26012 4.86556 8.67822 5.39008C8.83818 5.44897 9.00738 5.5061 9.18588 5.56149C9.30199 5.59755 9.30278 5.76969 9.18702 5.80736C9.01704 5.86172 8.84826 5.92037 8.68091 5.98288C7.26707 6.52025 6.53992 7.23949 6.00989 8.67265C5.94921 8.83945 5.89253 9.00767 5.83991 9.17715C5.80366 9.2934 5.62895 9.29419 5.59165 9.17824C5.53748 9.00924 5.47927 8.84158 5.41709 8.67474C4.8741 7.2476 4.13988 6.53544 2.72178 6.01092C2.56145 5.95115 2.39186 5.89222 2.21588 5.83916Z" fill="currentColor"/>
+                  </svg>
+                </span>
+                <span class="vh-adapt-menu__label">Predict impact</span>
+              </button>
+            </li>
+          </menu>
+        </div>
+
+        <div class="vh-adapt-popup" role="dialog" aria-label="Adapt to current deck" hidden>
+          <header class="vh-adapt-popup__header">
+            <span class="vh-adapt-popup__icon" aria-hidden="true">
+              <span class="vh-adapt-popup__icon-idle">
+                <svg viewBox="0 0 20 20" fill="none">
+                  <path d="M3.69313 9.73193C3.49951 9.67147 3.4982 9.383 3.69127 9.32078C3.97361 9.22978 4.25386 9.13235 4.53182 9.02854C6.88821 8.13291 8.10014 6.93418 8.98352 4.54558C9.08465 4.26758 9.17911 3.98724 9.26682 3.7048C9.32724 3.51027 9.61841 3.50895 9.68059 3.70293C9.77087 3.98456 9.86787 4.26403 9.97151 4.5411C10.8765 6.92066 12.1002 8.10926 14.4637 8.98347C14.7303 9.08162 15.0123 9.17684 15.3098 9.26915C15.5033 9.3292 15.5046 9.61615 15.3117 9.67827C15.0284 9.76954 14.7471 9.86729 14.4682 9.97146C12.1118 10.8671 10.899 12.0658 10.0165 14.4544C9.91537 14.7324 9.82091 15.0128 9.7332 15.2952C9.67278 15.4897 9.38161 15.4911 9.31943 15.2971C9.22915 15.0154 9.13215 14.736 9.02851 14.4589C8.12348 12.0784 6.89979 10.8907 4.5363 10.0165C4.25742 9.91525 3.97629 9.82036 3.69313 9.73193Z" fill="#10111D"/>
+                </svg>
+              </span>
+              <span class="vh-adapt-popup__icon-loading">
+                <svg class="vh-adapt-popup__icon-loading-svg" viewBox="0 0 20 20" fill="none">
+                  <g class="vh-adapt-popup__icon-spinner">
+                    <circle cx="10" cy="10" r="8.25" stroke="#656EDB" stroke-width="1.25" stroke-linecap="round" stroke-dasharray="39 13"/>
+                  </g>
+                  <path d="M3.69313 9.73193C3.49951 9.67147 3.4982 9.383 3.69127 9.32078C3.97361 9.22978 4.25386 9.13235 4.53182 9.02854C6.88821 8.13291 8.10014 6.93418 8.98352 4.54558C9.08465 4.26758 9.17911 3.98724 9.26682 3.7048C9.32724 3.51027 9.61841 3.50895 9.68059 3.70293C9.77087 3.98456 9.86787 4.26403 9.97151 4.5411C10.8765 6.92066 12.1002 8.10926 14.4637 8.98347C14.7303 9.08162 15.0123 9.17684 15.3098 9.26915C15.5033 9.3292 15.5046 9.61615 15.3117 9.67827C15.0284 9.76954 14.7471 9.86729 14.4682 9.97146C12.1118 10.8671 10.899 12.0658 10.0165 14.4544C9.91537 14.7324 9.82091 15.0128 9.7332 15.2952C9.67278 15.4897 9.38161 15.4911 9.31943 15.2971C9.22915 15.0154 9.13215 14.736 9.02851 14.4589C8.12348 12.0784 6.89979 10.8907 4.5363 10.0165C4.25742 9.91525 3.97629 9.82036 3.69313 9.73193Z" fill="#10111D"/>
+                </svg>
+              </span>
+            </span>
+            <h2 class="vh-adapt-popup__title">Adapt to current deck</h2>
+            <div class="vh-adapt-popup__pagination" aria-label="Suggestion pagination">
+              <button class="vh-adapt-popup__pagination-btn vh-adapt-popup__pagination-btn--prev" type="button" aria-label="Previous suggestion">
+                <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <path d="M12.5 15L7.5 10L12.5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+              <span class="vh-adapt-popup__pagination-label">2/2</span>
+              <button class="vh-adapt-popup__pagination-btn vh-adapt-popup__pagination-btn--next" type="button" aria-label="Next suggestion" disabled>
+                <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+            </div>
+            <div class="popup-more-wrap vh-adapt-popup__more-wrap">
+              <button class="vh-adapt-popup__more popup-more-trigger" type="button" aria-label="More options" aria-expanded="false" aria-haspopup="menu">
+                <svg width="4" height="14" viewBox="0 0 4 14" fill="none" aria-hidden="true">
+                  <circle cx="2" cy="2" r="1.5" fill="#10111d"/>
+                  <circle cx="2" cy="7" r="1.5" fill="#10111d"/>
+                  <circle cx="2" cy="12" r="1.5" fill="#10111d"/>
+                </svg>
+              </button>
+            </div>
+          </header>
+
+          <div class="vh-adapt-popup__body">
+            <div class="vh-adapt-popup__input" aria-label="Add any instruction">Add any instruction...</div>
+            <div class="vh-adapt-popup__tags">
+              <button class="vh-adapt-popup__tag" type="button"><span class="vh-adapt-popup__tag-label">More engaging</span></button>
+              <button class="vh-adapt-popup__tag" type="button"><span class="vh-adapt-popup__tag-label">Match current style</span></button>
+              <button class="vh-adapt-popup__tag" type="button"><span class="vh-adapt-popup__tag-label">Find missing element</span></button>
+            </div>
+          </div>
+
+          <div class="vh-adapt-popup__preview">
+            <div class="vh-adapt-popup__preview-clip">
+              <img
+                class="vh-adapt-popup__preview-img"
+                src="assets/popover-preview-crop2.png"
+                data-preview-generating="assets/flow-1-adapt-generating-preview.png"
+                data-preview-default="assets/popover-preview-crop.png"
+                data-preview-result-refine="assets/popover-preview-result.png"
+                alt=""
+                width="348"
+                height="156"
+                draggable="false"
+              >
+            </div>
+          </div>
+
+          <footer class="vh-adapt-popup__footer vh-adapt-popup__footer--search">
+            <button class="vh-adapt-popup__continue" type="button">Continue</button>
+          </footer>
+
+          <footer class="vh-adapt-popup__footer vh-adapt-popup__footer--generating">
+            <button class="vh-adapt-popup__stop" type="button">
+              <svg class="vh-adapt-popup__stop-icon" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                <rect x="1" y="1" width="10" height="10" rx="1" fill="#505251"/>
+              </svg>
+              <span>Stop generating</span>
+            </button>
+          </footer>
+
+          <footer class="vh-adapt-popup__footer vh-adapt-popup__footer--result vh-adapt-popup__footer--result-edit">
+            <button class="vh-adapt-popup__refine" type="button">Refine it</button>
+            <button class="vh-adapt-popup__edit" type="button">
+              <span>Edit on slide 3</span>
+              <svg class="vh-adapt-popup__edit-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M15 3h6v6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M10 14 21 3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </footer>
+
+          <footer class="vh-adapt-popup__footer vh-adapt-popup__footer--result vh-adapt-popup__footer--result-replace">
+            <button class="vh-adapt-popup__refine" type="button">Refine it</button>
+            <button class="vh-adapt-popup__replace" type="button">
+              <span>Replace</span>
+              <svg class="vh-adapt-popup__replace-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </footer>
+
+          <footer class="vh-adapt-popup__footer vh-adapt-popup__footer--refine">
+            <button class="vh-adapt-popup__back" type="button" aria-label="Back">
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M15.8333 9.99999H4.16663M9.99996 4.16666L4.16663 9.99999L9.99996 15.8333" stroke="#505251" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <div class="vh-adapt-popup__chat-input" role="button" tabindex="0" aria-label="Input">
+              <span class="vh-adapt-popup__cursor">|</span>
+              <span class="vh-adapt-popup__chat-text">Make it in my brownish colors</span>
+            </div>
+            <button class="vh-adapt-popup__send" type="button" aria-label="Send" disabled>
+              <svg viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                <g clip-path="url(#adapt-send-icon-clip)">
+                  <path d="M16.2963 1.48148L8.14817 9.62962M8.14817 9.62962L1.48151 6.66666L16.2963 1.48148L11.1111 16.2963L8.14817 9.62962Z" stroke="white" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round"/>
+                </g>
+                <defs>
+                  <clipPath id="adapt-send-icon-clip">
+                    <rect width="17.7778" height="17.7778" fill="white"/>
+                  </clipPath>
+                </defs>
+              </svg>
+            </button>
+          </footer>
+        </div>
+
+        <div class="update-toast vh-flow__update-toast" role="status" aria-live="polite">
+          <span class="update-toast__icon" aria-hidden="true">
+            <svg viewBox="0 0 20 20" fill="none">
+              <circle cx="10" cy="10" r="10" fill="#34A853"/>
+              <path d="M6 10.2L8.6 12.8L14.2 7.2" stroke="#ffffff" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <span class="update-toast__message">Slide 3 updated</span>
+          <button class="update-toast__revert" type="button">Revert</button>
+          <button class="update-toast__close" type="button" aria-label="Dismiss">
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M5 5L15 15M15 5L5 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="screen screen--deck-hidden" data-figma-frame="Frame 6632" data-figma-id="1:644">
+      <!-- Google Slides chrome (static PNGs) -->
+      <img class="layer" src="assets/image-257.png" alt="" width="1512" height="768" style="left:0;top:0;z-index:1" draggable="false">
+      <img
+        class="layer layer--sidebar"
+        src="assets/image-374.png"
+        data-sidebar-default="assets/image-374.png"
+        data-sidebar-replaced="assets/image-374-replaced.png"
+        alt=""
+        width="219"
+        height="655"
+        style="left:0;top:113px;z-index:2"
+        draggable="false"
+      >
+
+      <!-- Slide canvas — all interactions happen inside here -->
+      <div class="slide-canvas" style="left:380px;top:156px;width:905px;height:511px">
+        <img
+          class="slide-canvas__bg"
+          src="assets/image-373.png"
+          data-slide-default="assets/image-373.png"
+          data-slide-replaced="assets/slide-373-replaced.png"
+          alt=""
+          width="905"
+          height="511"
+          draggable="false"
+        >
+        <img
+          class="slide-canvas__spread-layer"
+          src="assets/global-spread-layer.png"
+          alt=""
+          width="905"
+          height="511"
+          draggable="false"
+        >
+
+        <!-- Selection: instance 1:642 @ 183,116 within slide -->
+        <div class="selection-box" aria-hidden="true">
+          <span class="handle handle-tl"></span>
+          <span class="handle handle-tm"></span>
+          <span class="handle handle-tr"></span>
+          <span class="handle handle-ml"></span>
+          <span class="handle handle-mr"></span>
+          <span class="handle handle-bl"></span>
+          <span class="handle handle-bm"></span>
+          <span class="handle handle-br"></span>
+        </div>
+
+        <!-- Popover: instance 1:643 @ 115,247 within slide -->
+        <div class="popover popover--step-1" data-step="step-1" role="dialog" aria-label="Adapt to current deck">
+          <header class="popover__header">
+            <span class="popover__icon" aria-hidden="true">
+              <span class="popover__icon-idle">
+                <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <path d="M3.69313 9.73193C3.49951 9.67147 3.4982 9.383 3.69127 9.32078C3.97361 9.22978 4.25386 9.13235 4.53182 9.02854C6.88821 8.13291 8.10014 6.93418 8.98352 4.54558C9.08465 4.26758 9.17911 3.98724 9.26682 3.7048C9.32724 3.51027 9.61841 3.50895 9.68059 3.70293C9.77087 3.98456 9.86787 4.26403 9.97151 4.5411C10.8765 6.92066 12.1002 8.10926 14.4637 8.98347C14.7303 9.08162 15.0123 9.17684 15.3098 9.26915C15.5033 9.3292 15.5046 9.61615 15.3117 9.67827C15.0284 9.76954 14.7471 9.86729 14.4682 9.97146C12.1118 10.8671 10.899 12.0658 10.0165 14.4544C9.91537 14.7324 9.82091 15.0128 9.7332 15.2952C9.67278 15.4897 9.38161 15.4911 9.31943 15.2971C9.22915 15.0154 9.13215 14.736 9.02851 14.4589C8.12348 12.0784 6.89979 10.8907 4.5363 10.0165C4.25742 9.91525 3.97629 9.82036 3.69313 9.73193Z" fill="#10111D"/>
+                </svg>
+              </span>
+              <span class="popover__icon-loading">
+                <svg class="popover__icon-loading-svg" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <g class="popover__icon-spinner">
+                    <circle cx="10" cy="10" r="8.25" stroke="#656EDB" stroke-width="1.25" stroke-linecap="round" stroke-dasharray="39 13"/>
+                  </g>
+                  <path d="M3.69313 9.73193C3.49951 9.67147 3.4982 9.383 3.69127 9.32078C3.97361 9.22978 4.25386 9.13235 4.53182 9.02854C6.88821 8.13291 8.10014 6.93418 8.98352 4.54558C9.08465 4.26758 9.17911 3.98724 9.26682 3.7048C9.32724 3.51027 9.61841 3.50895 9.68059 3.70293C9.77087 3.98456 9.86787 4.26403 9.97151 4.5411C10.8765 6.92066 12.1002 8.10926 14.4637 8.98347C14.7303 9.08162 15.0123 9.17684 15.3098 9.26915C15.5033 9.3292 15.5046 9.61615 15.3117 9.67827C15.0284 9.76954 14.7471 9.86729 14.4682 9.97146C12.1118 10.8671 10.899 12.0658 10.0165 14.4544C9.91537 14.7324 9.82091 15.0128 9.7332 15.2952C9.67278 15.4897 9.38161 15.4911 9.31943 15.2971C9.22915 15.0154 9.13215 14.736 9.02851 14.4589C8.12348 12.0784 6.89979 10.8907 4.5363 10.0165C4.25742 9.91525 3.97629 9.82036 3.69313 9.73193Z" fill="#10111D"/>
+                </svg>
+              </span>
+            </span>
+            <div class="popover__title">Adapt to current deck</div>
+            <div class="popover__pagination" aria-label="Suggestion pagination">
+              <button class="popover__pagination-btn popover__pagination-btn--prev" type="button" aria-label="Previous suggestion">
+                <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <path d="M12.5 15L7.5 10L12.5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+              <span class="popover__pagination-label">2/2</span>
+              <button class="popover__pagination-btn popover__pagination-btn--next" type="button" aria-label="Next suggestion" disabled>
+                <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+            </div>
+            <div class="popup-more-wrap">
+              <button class="popover__more popup-more-trigger" type="button" aria-label="More options" aria-expanded="false" aria-haspopup="menu">
+                <svg width="4" height="14" viewBox="0 0 4 14" fill="none">
+                  <circle cx="2" cy="2" r="1.5" fill="#10111d"/>
+                  <circle cx="2" cy="7" r="1.5" fill="#10111d"/>
+                  <circle cx="2" cy="12" r="1.5" fill="#10111d"/>
+                </svg>
+              </button>
+            </div>
+          </header>
+
+          <div class="popover__preview">
+            <div class="popover__preview-clip">
+              <img
+                class="popover__preview-img"
+                src="assets/popover-preview-crop.png"
+                data-preview-step-1="assets/popover-preview-crop.png"
+                data-preview-default="assets/popover-preview-crop.png"
+                data-preview-generating="assets/popover-preview-crop2.png"
+                data-preview-result="assets/popover-preview-result.png"
+                alt=""
+                width="348"
+                height="156"
+                draggable="false"
+              >
+            </div>
+          </div>
+
+          <div class="popover__footer popover__footer--input">
+            <button class="popover__back" type="button" aria-label="Back">
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M15.8333 9.99999H4.16663M9.99996 4.16666L4.16663 9.99999L9.99996 15.8333" stroke="#505251" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <div class="popover__input" role="button" tabindex="0" aria-label="Input">
+              <span class="popover__cursor">|</span>
+              <span class="popover__input-text">Make it in my brownish colors</span>
+            </div>
+            <button class="popover__send" type="button" aria-label="Send" disabled>
+              <svg viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                <g clip-path="url(#send-icon-clip)">
+                  <path d="M16.2963 1.48148L8.14817 9.62962M8.14817 9.62962L1.48151 6.66666L16.2963 1.48148L11.1111 16.2963L8.14817 9.62962Z" stroke="white" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round"/>
+                </g>
+                <defs>
+                  <clipPath id="send-icon-clip">
+                    <rect width="17.7778" height="17.7778" fill="white"/>
+                  </clipPath>
+                </defs>
+              </svg>
+            </button>
+          </div>
+
+          <div class="popover__footer popover__footer--generating">
+            <button class="popover__stop" type="button">
+              <svg class="popover__stop-icon" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                <rect x="1" y="1" width="10" height="10" rx="1" fill="#505251"/>
+              </svg>
+              <span>Stop generating</span>
+            </button>
+          </div>
+
+          <div class="popover__footer popover__footer--result">
+            <button class="popover__refine" type="button">Refine it</button>
+            <button class="popover__replace" type="button">
+              <span>Replace</span>
+              <svg class="popover__replace-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="update-toast" role="status" aria-live="polite">
+        <span class="update-toast__icon" aria-hidden="true">
+          <svg viewBox="0 0 20 20" fill="none">
+            <circle cx="10" cy="10" r="10" fill="#34A853"/>
+            <path d="M6 10.2L8.6 12.8L14.2 7.2" stroke="#ffffff" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="update-toast__message">Slide 3 updated</span>
+        <button class="update-toast__revert" type="button">Revert</button>
+        <button class="update-toast__close" type="button" aria-label="Dismiss">
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M5 5L15 15M15 5L5 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+
+      <img
+        class="sidebar-slide-3-replaced"
+        src="assets/slide-3-thumb.png"
+        alt=""
+        width="147"
+        height="73"
+        draggable="false"
+      >
+
+    </div>
+    </div>
+  </div>
+  </div>
+
+  <div class="flow-view" id="flow-2" data-flow="2" hidden>
+    <div class="viewport">
+      <div class="viewport__stage">
+        <div class="vh-flow f2-flow" data-figma-frame="Flow 2">
+          <img
+            class="vh-flow__bg"
+            src="assets/frame-6633.svg"
+            alt=""
+            width="1551"
+            height="784"
+            draggable="false"
+          >
+
+          <img
+            class="f2-vh-panel"
+            src="assets/flow-2-vh-panel.png"
+            data-f2-vh-panel-default="assets/flow-2-vh-panel.png"
+            data-f2-vh-panel-result="assets/flow-2-vh-panel-result.png?v=3"
+            alt=""
+            width="317"
+            height="784"
+            draggable="false"
+            aria-hidden="true"
+          >
+
+          <div class="vh-flow__slide-wrap" aria-hidden="true">
+            <img
+              class="vh-flow__slide"
+              src="assets/flow-2-slide.png?v=2"
+              data-f2-slide-default="assets/flow-2-slide.png?v=2"
+              data-f2-slide-result="assets/flow-2-slide-result.png"
+              alt=""
+              width="1024"
+              height="563"
+              draggable="false"
+            >
+          </div>
+
+          <img
+            class="f2-sidebar-slide-3"
+            src="assets/slide-3-thumb.png"
+            alt=""
+            width="293"
+            height="146"
+            draggable="false"
+            hidden
+          >
+
+          <div class="vh-flow__overlay">
+            <div class="vh-nav-group" data-vh-nav-expanded="true">
+              <div class="vh-nav-group__chips">
+                <span class="vh-nav-chip-wrap vh-nav-chip-wrap--hint vh-nav-chip-wrap--track">
+                  <span class="vh-onboard-hint" role="status" aria-label="Click Track down element">
+                    <svg class="vh-onboard-hint__cursor" width="20" height="24" viewBox="0 0 20 24" fill="none" aria-hidden="true">
+                      <path d="M1.25 1.25L1.25 19.75L6.5 14.5L9.75 22.25L12.25 21.25L9 13.5L16.25 13.5L1.25 1.25Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.25" stroke-linejoin="round"/>
+                    </svg>
+                  </span>
+                  <button class="vh-nav-chip vh-nav-chip--track" type="button" data-f2-action="track">
+                    <span class="vh-nav-chip__star" aria-hidden="true">
+                      <svg viewBox="0 0 12 12" fill="none">
+                        <path d="M2.21588 5.83916C2.09971 5.80288 2.09892 5.6298 2.21476 5.59247C2.38417 5.53787 2.55232 5.47941 2.71909 5.41712C4.13293 4.87975 4.86008 4.16051 5.39011 2.72735C5.45079 2.56055 5.50747 2.39233 5.56009 2.22285C5.59634 2.1066 5.77105 2.10581 5.80835 2.22176C5.86252 2.39076 5.92073 2.55842 5.98291 2.72526C6.5259 4.1524 7.26012 4.86556 8.67822 5.39008C8.83818 5.44897 9.00738 5.5061 9.18588 5.56149C9.30199 5.59755 9.30278 5.76969 9.18702 5.80736C9.01704 5.86172 8.84826 5.92037 8.68091 5.98288C7.26707 6.52025 6.53992 7.23949 6.00989 8.67265C5.94921 8.83945 5.89253 9.00767 5.83991 9.17715C5.80366 9.2934 5.62895 9.29419 5.59165 9.17824C5.53748 9.00924 5.47927 8.84158 5.41709 8.67474C4.8741 7.2476 4.13988 6.53544 2.72178 6.01092C2.56145 5.95115 2.39186 5.89222 2.21588 5.83916Z" fill="#10111D"/>
+                      </svg>
+                    </span>
+                    <span class="vh-nav-chip__label">Track down element</span>
+                  </button>
+                </span>
+
+                <button class="vh-nav-chip vh-nav-chip--turning" type="button" data-f2-action="turning">
+                  <span class="vh-nav-chip__star" aria-hidden="true">
+                    <svg viewBox="0 0 12 12" fill="none">
+                      <path d="M2.21588 5.83916C2.09971 5.80288 2.09892 5.6298 2.21476 5.59247C2.38417 5.53787 2.55232 5.47941 2.71909 5.41712C4.13293 4.87975 4.86008 4.16051 5.39011 2.72735C5.45079 2.56055 5.50747 2.39233 5.56009 2.22285C5.59634 2.1066 5.77105 2.10581 5.80835 2.22176C5.86252 2.39076 5.92073 2.55842 5.98291 2.72526C6.5259 4.1524 7.26012 4.86556 8.67822 5.39008C8.83818 5.44897 9.00738 5.5061 9.18588 5.56149C9.30199 5.59755 9.30278 5.76969 9.18702 5.80736C9.01704 5.86172 8.84826 5.92037 8.68091 5.98288C7.26707 6.52025 6.53992 7.23949 6.00989 8.67265C5.94921 8.83945 5.89253 9.00767 5.83991 9.17715C5.80366 9.2934 5.62895 9.29419 5.59165 9.17824C5.53748 9.00924 5.47927 8.84158 5.41709 8.67474C4.8741 7.2476 4.13988 6.53544 2.72178 6.01092C2.56145 5.95115 2.39186 5.89222 2.21588 5.83916Z" fill="#10111D"/>
+                    </svg>
+                  </span>
+                  <span class="vh-nav-chip__label">Find key turning points</span>
+                </button>
+
+                <button class="vh-nav-chip vh-nav-chip--evolution" type="button" data-f2-action="evolution">
+                  <span class="vh-nav-chip__star" aria-hidden="true">
+                    <svg viewBox="0 0 12 12" fill="none">
+                      <path d="M2.21588 5.83916C2.09971 5.80288 2.09892 5.6298 2.21476 5.59247C2.38417 5.53787 2.55232 5.47941 2.71909 5.41712C4.13293 4.87975 4.86008 4.16051 5.39011 2.72735C5.45079 2.56055 5.50747 2.39233 5.56009 2.22285C5.59634 2.1066 5.77105 2.10581 5.80835 2.22176C5.86252 2.39076 5.92073 2.55842 5.98291 2.72526C6.5259 4.1524 7.26012 4.86556 8.67822 5.39008C8.83818 5.44897 9.00738 5.5061 9.18588 5.56149C9.30199 5.59755 9.30278 5.76969 9.18702 5.80736C9.01704 5.86172 8.84826 5.92037 8.68091 5.98288C7.26707 6.52025 6.53992 7.23949 6.00989 8.67265C5.94921 8.83945 5.89253 9.00767 5.83991 9.17715C5.80366 9.2934 5.62895 9.29419 5.59165 9.17824C5.53748 9.00924 5.47927 8.84158 5.41709 8.67474C4.8741 7.2476 4.13988 6.53544 2.72178 6.01092C2.56145 5.95115 2.39186 5.89222 2.21588 5.83916Z" fill="#10111D"/>
+                    </svg>
+                  </span>
+                  <span class="vh-nav-chip__label">Analyze project evolution</span>
+                </button>
+              </div>
+
+              <button
+                class="vh-nav-chip vh-nav-chip--condensed"
+                type="button"
+                aria-expanded="false"
+                aria-label="Expand suggested actions"
+                data-f2-action="nav-toggle"
+              >
+                <span class="vh-nav-chip__star" aria-hidden="true">
+                  <svg viewBox="0 0 12 12" fill="none">
+                    <path d="M2.21588 5.83916C2.09971 5.80288 2.09892 5.6298 2.21476 5.59247C2.38417 5.53787 2.55232 5.47941 2.71909 5.41712C4.13293 4.87975 4.86008 4.16051 5.39011 2.72735C5.45079 2.56055 5.50747 2.39233 5.56009 2.22285C5.59634 2.1066 5.77105 2.10581 5.80835 2.22176C5.86252 2.39076 5.92073 2.55842 5.98291 2.72526C6.5259 4.1524 7.26012 4.86556 8.67822 5.39008C8.83818 5.44897 9.00738 5.5061 9.18588 5.56149C9.30199 5.59755 9.30278 5.76969 9.18702 5.80736C9.01704 5.86172 8.84826 5.92037 8.68091 5.98288C7.26707 6.52025 6.53992 7.23949 6.00989 8.67265C5.94921 8.83945 5.89253 9.00767 5.83991 9.17715C5.80366 9.2934 5.62895 9.29419 5.59165 9.17824C5.53748 9.00924 5.47927 8.84158 5.41709 8.67474C4.8741 7.2476 4.13988 6.53544 2.72178 6.01092C2.56145 5.95115 2.39186 5.89222 2.21588 5.83916Z" fill="#10111D"/>
+                  </svg>
+                </span>
+                <span class="vh-nav-chip__label">Suggested actions</span>
+                <span class="vh-nav-chip__chevron" aria-hidden="true">
+                  <svg viewBox="0 0 16 16" fill="none">
+                    <path d="M6 4L10 8L6 12" stroke="#454746" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+              </button>
+
+              <button
+                class="vh-nav-group__toggle"
+                type="button"
+                aria-expanded="true"
+                aria-label="Collapse suggested actions"
+                data-f2-action="nav-toggle"
+              >
+                <svg class="vh-nav-group__chevron vh-nav-group__chevron--collapse" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M10 4L6 8L10 12" stroke="#454746" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+            </div>
+
+            <div class="f2-track-popup" role="dialog" aria-label="Track down element" hidden>
+              <header class="f2-track-popup__header">
+                <button class="f2-track-popup__back" type="button" aria-label="Back" hidden>
+                  <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <path d="M15.8333 9.99999H4.16663M9.99996 4.16666L4.16663 9.99999L9.99996 15.8333" stroke="#525252" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+                <span class="f2-track-popup__icon" aria-hidden="true">
+                  <span class="f2-track-popup__icon-idle">
+                    <svg viewBox="0 0 20 20" fill="none">
+                      <path d="M3.69313 9.73193C3.49951 9.67147 3.4982 9.383 3.69127 9.32078C3.97361 9.22978 4.25386 9.13235 4.53182 9.02854C6.88821 8.13291 8.10014 6.93418 8.98352 4.54558C9.08465 4.26758 9.17911 3.98724 9.26682 3.7048C9.32724 3.51027 9.61841 3.50895 9.68059 3.70293C9.77087 3.98456 9.86787 4.26403 9.97151 4.5411C10.8765 6.92066 12.1002 8.10926 14.4637 8.98347C14.7303 9.08162 15.0123 9.17684 15.3098 9.26915C15.5033 9.3292 15.5046 9.61615 15.3117 9.67827C15.0284 9.76954 14.7471 9.86729 14.4682 9.97146C12.1118 10.8671 10.899 12.0658 10.0165 14.4544C9.91537 14.7324 9.82091 15.0128 9.7332 15.2952C9.67278 15.4897 9.38161 15.4911 9.31943 15.2971C9.22915 15.0154 9.13215 14.736 9.02851 14.4589C8.12348 12.0784 6.89979 10.8907 4.5363 10.0165C4.25742 9.91525 3.97629 9.82036 3.69313 9.73193Z" fill="#10111D"/>
+                    </svg>
+                  </span>
+                  <span class="f2-track-popup__icon-loading">
+                    <svg class="f2-track-popup__icon-loading-svg" viewBox="0 0 20 20" fill="none">
+                      <g class="f2-track-popup__icon-spinner">
+                        <circle cx="10" cy="10" r="8.25" stroke="#656EDB" stroke-width="1.25" stroke-linecap="round" stroke-dasharray="39 13"/>
+                      </g>
+                      <path d="M3.69313 9.73193C3.49951 9.67147 3.4982 9.383 3.69127 9.32078C3.97361 9.22978 4.25386 9.13235 4.53182 9.02854C6.88821 8.13291 8.10014 6.93418 8.98352 4.54558C9.08465 4.26758 9.17911 3.98724 9.26682 3.7048C9.32724 3.51027 9.61841 3.50895 9.68059 3.70293C9.77087 3.98456 9.86787 4.26403 9.97151 4.5411C10.8765 6.92066 12.1002 8.10926 14.4637 8.98347C14.7303 9.08162 15.0123 9.17684 15.3098 9.26915C15.5033 9.3292 15.5046 9.61615 15.3117 9.67827C15.0284 9.76954 14.7471 9.86729 14.4682 9.97146C12.1118 10.8671 10.899 12.0658 10.0165 14.4544C9.91537 14.7324 9.82091 15.0128 9.7332 15.2952C9.67278 15.4897 9.38161 15.4911 9.31943 15.2971C9.22915 15.0154 9.13215 14.736 9.02851 14.4589C8.12348 12.0784 6.89979 10.8907 4.5363 10.0165C4.25742 9.91525 3.97629 9.82036 3.69313 9.73193Z" fill="#10111D"/>
+                    </svg>
+                  </span>
+                </span>
+                <h2 class="f2-track-popup__title">Track down element</h2>
+                <div class="popup-more-wrap">
+                  <button class="f2-track-popup__more popup-more-trigger" type="button" aria-label="More options" aria-expanded="false" aria-haspopup="menu">
+                    <svg width="4" height="14" viewBox="0 0 4 14" fill="none" aria-hidden="true">
+                      <circle cx="2" cy="2" r="1.5" fill="#10111d"/>
+                      <circle cx="2" cy="7" r="1.5" fill="#10111d"/>
+                      <circle cx="2" cy="12" r="1.5" fill="#10111d"/>
+                    </svg>
+                  </button>
+                </div>
+              </header>
+
+              <div class="f2-track-popup__list">
+                <button class="f2-track-popup__item" type="button" data-f2-item="global-spread">
+                  <img class="f2-track-popup__thumb" src="assets/flow-2-thumb-global-spread.svg" alt="" width="100" height="60" draggable="false">
+                  <span class="f2-track-popup__item-body">
+                    <span class="f2-track-popup__item-title">'Global spread' tag</span>
+                    <span class="f2-track-popup__item-meta">
+                      <svg class="f2-track-popup__clock" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                        <circle cx="6" cy="6" r="4.75" stroke="#70757A" stroke-width="1"/>
+                        <path d="M6 3.5V6L7.75 7.75" stroke="#70757A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+                      </svg>
+                      June 12, 4:38PM
+                    </span>
+                  </span>
+                </button>
+
+                <button class="f2-track-popup__item" type="button">
+                  <img class="f2-track-popup__thumb" src="assets/flow-2-thumb-market-table.svg" alt="" width="100" height="60" draggable="false">
+                  <span class="f2-track-popup__item-body">
+                    <span class="f2-track-popup__item-title">Market advantage table</span>
+                    <span class="f2-track-popup__item-meta">
+                      <svg class="f2-track-popup__clock" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                        <circle cx="6" cy="6" r="4.75" stroke="#70757A" stroke-width="1"/>
+                        <path d="M6 3.5V6L7.75 7.75" stroke="#70757A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+                      </svg>
+                      June 12, 4:38PM
+                    </span>
+                  </span>
+                </button>
+
+                <button class="f2-track-popup__item" type="button">
+                  <img class="f2-track-popup__thumb" src="assets/flow-2-thumb-financial-graph.svg" alt="" width="100" height="60" draggable="false">
+                  <span class="f2-track-popup__item-body">
+                    <span class="f2-track-popup__item-title">Financial projects graph</span>
+                    <span class="f2-track-popup__item-meta">
+                      <svg class="f2-track-popup__clock" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                        <circle cx="6" cy="6" r="4.75" stroke="#70757A" stroke-width="1"/>
+                        <path d="M6 3.5V6L7.75 7.75" stroke="#70757A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+                      </svg>
+                      June 12, 4:38PM
+                    </span>
+                  </span>
+                </button>
+              </div>
+
+              <div class="f2-track-popup__loading" hidden>
+                <div class="f2-track-popup__skeleton" aria-hidden="true">
+                  <span class="f2-track-popup__skeleton-bar f2-track-popup__skeleton-bar--1"></span>
+                  <span class="f2-track-popup__skeleton-bar f2-track-popup__skeleton-bar--2"></span>
+                  <span class="f2-track-popup__skeleton-bar f2-track-popup__skeleton-bar--3"></span>
+                  <span class="f2-track-popup__skeleton-bar f2-track-popup__skeleton-bar--4"></span>
+                  <span class="f2-track-popup__skeleton-bar f2-track-popup__skeleton-bar--5"></span>
+                </div>
+                <div class="f2-track-popup__preview-card">
+                  <div class="f2-track-popup__preview-tag">Global spread</div>
+                </div>
+              </div>
+
+              <div class="f2-track-popup__result" hidden>
+                <div class="f2-track-popup__result-body">
+                  <h3 class="f2-track-popup__result-heading">Looking for this?</h3>
+                  <p class="f2-track-popup__result-desc">
+                    This element was created by
+                    <span class="f2-track-popup__attribution">
+                      <span class="f2-track-popup__avatar f2-track-popup__avatar--ron" aria-hidden="true">R</span>
+                      Ron Helkins
+                    </span>
+                    on Jan 12 and deleted by
+                    <span class="f2-track-popup__attribution">
+                      <span class="f2-track-popup__avatar f2-track-popup__avatar--david" aria-hidden="true">D</span>
+                      David Ronals
+                    </span>
+                    on Jan 8.
+                  </p>
+                  <div class="f2-track-popup__preview-card">
+                    <div class="f2-track-popup__preview-tag">Global spread</div>
+                  </div>
+                </div>
+                <footer class="f2-track-popup__result-footer">
+                  <button class="f2-track-popup__ask-more" type="button">Ask more about it</button>
+                  <button class="f2-track-popup__close" type="button">Close</button>
+                </footer>
+              </div>
+
+              <footer class="f2-track-popup__footer">
+                <div class="f2-track-popup__input" aria-label="Describe what you're looking for">Describe what you're looking for...</div>
+                <button class="f2-track-popup__send" type="button" aria-label="Send" disabled>
+                  <svg viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                    <g clip-path="url(#f2-send-icon-clip)">
+                      <path d="M16.2963 1.48148L8.14817 9.62962M8.14817 9.62962L1.48151 6.66666L16.2963 1.48148L11.1111 16.2963L8.14817 9.62962Z" stroke="white" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round"/>
+                    </g>
+                    <defs>
+                      <clipPath id="f2-send-icon-clip">
+                        <rect width="17.7778" height="17.7778" fill="white"/>
+                      </clipPath>
+                    </defs>
+                  </svg>
+                </button>
+              </footer>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="flow-view" id="flow-3" data-flow="3" hidden>
+    <div class="viewport">
+      <div class="viewport__stage">
+        <div class="f3-flow" data-figma-frame="Flow 3">
+          <img
+            class="f3-flow__bg"
+            src="assets/frame-6583.svg?v=1"
+            alt=""
+            width="1551"
+            height="784"
+            draggable="false"
+          >
+
+          <div class="f3-flow__slide-wrap" aria-hidden="true">
+            <img
+              class="f3-flow__slide"
+              src="assets/f3-slide-replaced.png?v=4"
+              data-slide-result="assets/f3-slide-replaced.png?v=4"
+              data-slide-refined="assets/f3-slide-replaced.png?v=4"
+              alt=""
+              width="1024"
+              height="574"
+              draggable="false"
+            >
+          </div>
+
+          <img
+            class="f3-sidebar-slide-2"
+            src="assets/f3-slide-2-thumb.png?v=1"
+            alt=""
+            width="308"
+            height="174"
+            draggable="false"
+            aria-hidden="true"
+          >
+
+          <div class="f3-flow__overlay">
+            <span class="f3-typing-indicator" aria-hidden="true"></span>
+
+            <img
+              class="f3-toc-selection"
+              src="assets/f3-toc-selection.svg?v=4"
+              alt=""
+              width="1551"
+              height="784"
+              draggable="false"
+              aria-hidden="true"
+            >
+
+            <img
+              class="f3-flow__badge-one"
+              src="assets/f3-badge-one.svg"
+              alt=""
+              width="42"
+              height="42"
+              draggable="false"
+            >
+
+            <div class="f3-star-anchor f3-star-anchor--hint">
+              <span class="vh-onboard-hint" role="status" aria-label="Click suggestion">
+                <svg class="vh-onboard-hint__cursor" width="20" height="24" viewBox="0 0 20 24" fill="none" aria-hidden="true">
+                  <path d="M1.25 1.25L1.25 19.75L6.5 14.5L9.75 22.25L12.25 21.25L9 13.5L16.25 13.5L1.25 1.25Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.25" stroke-linejoin="round"/>
+                </svg>
+              </span>
+              <button class="f3-flow__star-marker" type="button" aria-label="Regenerate from past deck" aria-expanded="false">
+                <img
+                  src="assets/f3-star-marker.svg"
+                  alt=""
+                  width="42"
+                  height="42"
+                  draggable="false"
+                >
+              </button>
+
+              <div class="f3-regen-popup" role="dialog" aria-label="Regenerate from past deck">
+                <header class="f3-regen-popup__header">
+                  <span class="f3-regen-popup__icon" aria-hidden="true">
+                    <span class="f3-regen-popup__icon-idle">
+                      <svg viewBox="0 0 20 20" fill="none">
+                        <path d="M3.69313 9.73193C3.49951 9.67147 3.4982 9.383 3.69127 9.32078C3.97361 9.22978 4.25386 9.13235 4.53182 9.02854C6.88821 8.13291 8.10014 6.93418 8.98352 4.54558C9.08465 4.26758 9.17911 3.98724 9.26682 3.7048C9.32724 3.51027 9.61841 3.50895 9.68059 3.70293C9.77087 3.98456 9.86787 4.26403 9.97151 4.5411C10.8765 6.92066 12.1002 8.10926 14.4637 8.98347C14.7303 9.08162 15.0123 9.17684 15.3098 9.26915C15.5033 9.3292 15.5046 9.61615 15.3117 9.67827C15.0284 9.76954 14.7471 9.86729 14.4682 9.97146C12.1118 10.8671 10.899 12.0658 10.0165 14.4544C9.91537 14.7324 9.82091 15.0128 9.7332 15.2952C9.67278 15.4897 9.38161 15.4911 9.31943 15.2971C9.22915 15.0154 9.13215 14.736 9.02851 14.4589C8.12348 12.0784 6.89979 10.8907 4.5363 10.0165C4.25742 9.91525 3.97629 9.82036 3.69313 9.73193Z" fill="#10111D"/>
+                      </svg>
+                    </span>
+                    <span class="f3-regen-popup__icon-loading">
+                      <svg class="f3-regen-popup__icon-loading-svg" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                        <g class="f3-regen-popup__icon-spinner">
+                          <circle cx="10" cy="10" r="8.25" stroke="#656EDB" stroke-width="1.25" stroke-linecap="round" stroke-dasharray="39 13"/>
+                        </g>
+                        <path d="M3.69313 9.73193C3.49951 9.67147 3.4982 9.383 3.69127 9.32078C3.97361 9.22978 4.25386 9.13235 4.53182 9.02854C6.88821 8.13291 8.10014 6.93418 8.98352 4.54558C9.08465 4.26758 9.17911 3.98724 9.26682 3.7048C9.32724 3.51027 9.61841 3.50895 9.68059 3.70293C9.77087 3.98456 9.86787 4.26403 9.97151 4.5411C10.8765 6.92066 12.1002 8.10926 14.4637 8.98347C14.7303 9.08162 15.0123 9.17684 15.3098 9.26915C15.5033 9.3292 15.5046 9.61615 15.3117 9.67827C15.0284 9.76954 14.7471 9.86729 14.4682 9.97146C12.1118 10.8671 10.899 12.0658 10.0165 14.4544C9.91537 14.7324 9.82091 15.0128 9.7332 15.2952C9.67278 15.4897 9.38161 15.4911 9.31943 15.2971C9.22915 15.0154 9.13215 14.736 9.02851 14.4589C8.12348 12.0784 6.89979 10.8907 4.5363 10.0165C4.25742 9.91525 3.97629 9.82036 3.69313 9.73193Z" fill="#10111D"/>
+                      </svg>
+                    </span>
+                  </span>
+                  <h2
+                    class="f3-regen-popup__title"
+                    data-default-title="Regenerate from past deck"
+                    data-refine-title="Change to a serific font"
+                  >Regenerate from past deck</h2>
+                  <div class="f3-regen-popup__pagination" aria-label="Suggestion pagination">
+                    <button class="f3-regen-popup__pagination-btn f3-regen-popup__pagination-btn--prev" type="button" aria-label="Previous suggestion">
+                      <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                        <path d="M12.5 15L7.5 10L12.5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                      </svg>
+                    </button>
+                    <span class="f3-regen-popup__pagination-label">2/2</span>
+                    <button class="f3-regen-popup__pagination-btn f3-regen-popup__pagination-btn--next" type="button" aria-label="Next suggestion" disabled>
+                      <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                        <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                      </svg>
+                    </button>
+                  </div>
+                  <div class="popup-more-wrap">
+                    <button class="f3-regen-popup__more popup-more-trigger" type="button" aria-label="More options" aria-expanded="false" aria-haspopup="menu">
+                      <svg width="4" height="14" viewBox="0 0 4 14" fill="none" aria-hidden="true">
+                        <circle cx="2" cy="2" r="1.5" fill="#10111d"/>
+                        <circle cx="2" cy="7" r="1.5" fill="#10111d"/>
+                        <circle cx="2" cy="12" r="1.5" fill="#10111d"/>
+                      </svg>
+                    </button>
+                  </div>
+                </header>
+
+                <div class="f3-regen-popup__body">
+                  <p class="f3-regen-popup__desc">
+                    A past deck had a strong table of contents that can fit here. Generate it adapted to your content?
+                  </p>
+                  <div class="f3-regen-popup__tag">
+                    <svg class="f3-regen-popup__tag-icon" viewBox="27 105 12 12" fill="none" aria-hidden="true">
+                      <path d="M32.0001 111.5C32.2148 111.787 32.4888 112.025 32.8034 112.196C33.118 112.368 33.4659 112.471 33.8234 112.496C34.181 112.522 34.5399 112.47 34.8758 112.345C35.2117 112.22 35.5167 112.024 35.7701 111.77L37.2701 110.27C37.7255 109.798 37.9775 109.167 37.9718 108.511C37.9661 107.856 37.7032 107.229 37.2396 106.765C36.7761 106.302 36.1491 106.039 35.4936 106.033C34.8381 106.028 34.2066 106.28 33.7351 106.735L32.8751 107.59M34.0001 110.5C33.7854 110.213 33.5114 109.975 33.1968 109.804C32.8822 109.632 32.5343 109.529 32.1768 109.504C31.8192 109.478 31.4603 109.53 31.1244 109.655C30.7885 109.78 30.4835 109.976 30.2301 110.23L28.7301 111.73C28.2747 112.201 28.0227 112.833 28.0284 113.488C28.0341 114.144 28.297 114.771 28.7606 115.235C29.2241 115.698 29.8511 115.961 30.5066 115.967C31.1621 115.972 31.7936 115.72 32.2651 115.265L33.1201 114.41" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <span>March board deck, 12 Mar 2025</span>
+                  </div>
+                  <div class="f3-regen-popup__preview">
+                    <img
+                      class="f3-regen-popup__preview-img"
+                      src="assets/f3-regen-preview.png?v=2"
+                      data-preview-default="assets/f3-regen-preview.png?v=2"
+                      data-preview-generating="assets/f3-regen-generating-preview.png"
+                      data-preview-result="assets/f3-regen-preview-result.png"
+                      data-preview-refine-generating="assets/f3-refine-generating-preview.png"
+                      data-preview-refined="assets/f3-regen-preview-refined.png"
+                      alt=""
+                      width="348"
+                      height="148"
+                      draggable="false"
+                    >
+                  </div>
+                </div>
+
+                <footer class="f3-regen-popup__footer f3-regen-popup__footer--actions">
+                  <button class="f3-regen-popup__dismiss" type="button">No thanks</button>
+                  <button class="f3-regen-popup__generate" type="button">Generate</button>
+                </footer>
+
+                <footer class="f3-regen-popup__footer f3-regen-popup__footer--generating">
+                  <button class="f3-regen-popup__stop" type="button">
+                    <svg class="f3-regen-popup__stop-icon" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                      <rect x="1" y="1" width="10" height="10" rx="1" fill="#505251"/>
+                    </svg>
+                    <span>Stop generating</span>
+                  </button>
+                </footer>
+
+                <footer class="f3-regen-popup__footer f3-regen-popup__footer--result">
+                  <button class="f3-regen-popup__refine" type="button">Refine it</button>
+                  <button class="f3-regen-popup__replace" type="button">
+                    <span>Replace</span>
+                    <svg class="f3-regen-popup__replace-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                      <path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </button>
+                </footer>
+
+                <footer class="f3-regen-popup__footer f3-regen-popup__footer--refine">
+                  <button class="f3-regen-popup__back" type="button" aria-label="Back">
+                    <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                      <path d="M15.8333 9.99999H4.16663M9.99996 4.16666L4.16663 9.99999L9.99996 15.8333" stroke="#505251" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </button>
+                  <div class="f3-regen-popup__chat-input" role="button" tabindex="0" aria-label="Input">
+                    <span class="f3-regen-popup__cursor">|</span>
+                    <span class="f3-regen-popup__chat-text">Change to a serific font</span>
+                  </div>
+                  <button class="f3-regen-popup__send" type="button" aria-label="Send" disabled>
+                    <svg viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                      <g clip-path="url(#f3-send-icon-clip)">
+                        <path d="M16.2963 1.48148L8.14817 9.62962M8.14817 9.62962L1.48151 6.66666L16.2963 1.48148L11.1111 16.2963L8.14817 9.62962Z" stroke="white" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round"/>
+                      </g>
+                      <defs>
+                        <clipPath id="f3-send-icon-clip">
+                          <rect width="17.7778" height="17.7778" fill="white"/>
+                        </clipPath>
+                      </defs>
+                    </svg>
+                  </button>
+                </footer>
+              </div>
+            </div>
+          </div>
+
+          <div class="update-toast f3-flow__update-toast" role="status" aria-live="polite">
+            <span class="update-toast__icon" aria-hidden="true">
+              <svg viewBox="0 0 20 20" fill="none">
+                <circle cx="10" cy="10" r="10" fill="#34A853"/>
+                <path d="M6 10.2L8.6 12.8L14.2 7.2" stroke="#ffffff" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </span>
+            <span class="update-toast__message">Slide 2 updated</span>
+            <button class="update-toast__revert f3-flow__toast-revert" type="button">Revert</button>
+            <button class="update-toast__close f3-flow__toast-close" type="button" aria-label="Dismiss">
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M5 5L15 15M15 5L5 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="popup-more-menu.js?v=2"></script>
+  <script src="main.js?v=4"></script>
+  <script src="flow-2.js"></script>
+  <script src="flow-3.js?v=16"></script>
+</body>
+</html>

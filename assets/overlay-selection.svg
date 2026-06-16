@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="486" height="153" viewBox="-7 -5 486 153">
+<g transform="translate(-2,0)">
+<rect x="0.75" y="0.75" width="474.5" height="142.5" rx="3.25" ry="3.25" fill="none" stroke="rgba(9,87,208,1.0000)" stroke-width="1.5"/>
+</g>
+<g transform="translate(-7,136)">
+<ellipse cx="6" cy="6" rx="6" ry="6" fill="rgba(255,255,255,1.0000)"/>
+<ellipse cx="6" cy="6" rx="5.25" ry="5.25" fill="none" stroke="rgba(9,87,208,1.0000)" stroke-width="1.5"/>
+</g>
+<g transform="translate(-7,-5)">
+<ellipse cx="6" cy="6" rx="6" ry="6" fill="rgba(255,255,255,1.0000)"/>
+<ellipse cx="6" cy="6" rx="5.25" ry="5.25" fill="none" stroke="rgba(9,87,208,1.0000)" stroke-width="1.5"/>
+</g>
+<g transform="translate(226,-2)">
+<rect x="0" y="0" width="20" height="6" rx="2" ry="2" fill="rgba(255,255,255,1.0000)"/>
+<rect x="0.75" y="0.75" width="18.5" height="4.5" rx="1.25" ry="1.25" fill="none" stroke="rgba(9,87,208,1.0000)" stroke-width="1.5"/>
+</g>
+<g transform="matrix(1,0,0,1,470,64)">
+<path d="M0,14.67C0,15.4 0.9,16 2,16L0,1.33L2,0L4,0L6,1.33L6,14.67L4,16L2,16Z" fill="rgba(255,255,255,1.0000)" fill-rule="evenodd"/>
+</g>
+<g transform="matrix(1,0,0,1,-4,64)">
+<path d="M0,14.67C0,15.4 0.9,16 2,16L0,1.33L2,0L4,0L6,1.33L6,14.67L4,16L2,16Z" fill="rgba(255,255,255,1.0000)" fill-rule="evenodd"/>
+</g>
+<g transform="translate(226,141)">
+<rect x="0" y="0" width="20" height="6" rx="2" ry="2" fill="rgba(255,255,255,1.0000)"/>
+<rect x="0.75" y="0.75" width="18.5" height="4.5" rx="1.25" ry="1.25" fill="none" stroke="rgba(9,87,208,1.0000)" stroke-width="1.5"/>
+</g>
+<g transform="translate(467,136)">
+<ellipse cx="6" cy="6" rx="6" ry="6" fill="rgba(255,255,255,1.0000)"/>
+<ellipse cx="6" cy="6" rx="5.25" ry="5.25" fill="none" stroke="rgba(9,87,208,1.0000)" stroke-width="1.5"/>
+</g>
+<g transform="translate(467,-5)">
+<ellipse cx="6" cy="6" rx="6" ry="6" fill="rgba(255,255,255,1.0000)"/>
+<ellipse cx="6" cy="6" rx="5.25" ry="5.25" fill="none" stroke="rgba(9,87,208,1.0000)" stroke-width="1.5"/>
+</g>
+</svg>
